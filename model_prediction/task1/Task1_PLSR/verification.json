@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "untouched_existing_result_files": 90,
+  "task1_summary_rows": 6,
+  "matched_comparison_rows": 24,
+  "checks": [
+    "Exact same rows/folds as QR",
+    "No biometric or squared inputs in PLSR",
+    "Selected component count minimizes CV RMSE",
+    "Saved coefficients reproduce validation predictions",
+    "All summary metrics reproduced",
+    "Task 2/3 and QR results unchanged byte for byte"
+  ]
+}

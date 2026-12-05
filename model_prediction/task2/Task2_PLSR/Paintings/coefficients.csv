@@ -1,0 +1,2 @@
+﻿model,components,intercept,historical_performance,historical_heartrate,risk,current_heartrate,post_rest
+with_heart,3,3.74472531747452,1.06204006463665,-0.241439231647758,0.924470461885015,0.0834287348198461,0.0960417212477242

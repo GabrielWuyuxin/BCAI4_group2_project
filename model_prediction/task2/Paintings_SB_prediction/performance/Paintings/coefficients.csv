@@ -1,0 +1,2 @@
+﻿model,intercept,historical_performance,risk,post_rest,current_heartrate,current_heartrate_sq
+Quadratic regression,4.24236354233422,1.05778145307505,0.679855208379032,-0.0505325270007821,-0.022133299705801,-0.00216987142566949

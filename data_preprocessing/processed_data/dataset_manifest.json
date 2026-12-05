@@ -1,0 +1,790 @@
+[
+  {
+    "file": "task1/PLSR/Paintings_train.csv",
+    "task": 1,
+    "model": "PLSR",
+    "condition": "Paintings",
+    "split": "train",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "risk",
+      "post_rest"
+    ],
+    "rows": 391,
+    "participants": 28
+  },
+  {
+    "file": "task1/PLSR/Paintings_validation.csv",
+    "task": 1,
+    "model": "PLSR",
+    "condition": "Paintings",
+    "split": "validation",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "risk",
+      "post_rest"
+    ],
+    "rows": 105,
+    "participants": 8
+  },
+  {
+    "file": "task1/Quadratic/Paintings_train.csv",
+    "task": 1,
+    "model": "Quadratic",
+    "condition": "Paintings",
+    "split": "train",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "historical_performance_sq",
+      "risk",
+      "post_rest"
+    ],
+    "rows": 391,
+    "participants": 28
+  },
+  {
+    "file": "task1/Quadratic/Paintings_validation.csv",
+    "task": 1,
+    "model": "Quadratic",
+    "condition": "Paintings",
+    "split": "validation",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "historical_performance_sq",
+      "risk",
+      "post_rest"
+    ],
+    "rows": 105,
+    "participants": 8
+  },
+  {
+    "file": "task2/PLSR/Paintings_train.csv",
+    "task": 2,
+    "model": "PLSR",
+    "condition": "Paintings",
+    "split": "train",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "historical_heartrate",
+      "risk",
+      "current_heartrate",
+      "post_rest"
+    ],
+    "rows": 317,
+    "participants": 28
+  },
+  {
+    "file": "task2/PLSR/Paintings_validation.csv",
+    "task": 2,
+    "model": "PLSR",
+    "condition": "Paintings",
+    "split": "validation",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "historical_heartrate",
+      "risk",
+      "current_heartrate",
+      "post_rest"
+    ],
+    "rows": 94,
+    "participants": 8
+  },
+  {
+    "file": "task2/MLP/Paintings_train.csv",
+    "task": 2,
+    "model": "MLP",
+    "condition": "Paintings",
+    "split": "train",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "risk",
+      "post_rest",
+      "historical_heartrate",
+      "current_heartrate"
+    ],
+    "rows": 317,
+    "participants": 28
+  },
+  {
+    "file": "task2/MLP/Paintings_validation.csv",
+    "task": 2,
+    "model": "MLP",
+    "condition": "Paintings",
+    "split": "validation",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "risk",
+      "post_rest",
+      "historical_heartrate",
+      "current_heartrate"
+    ],
+    "rows": 94,
+    "participants": 8
+  },
+  {
+    "file": "task2/Quadratic/Paintings_train.csv",
+    "task": 2,
+    "model": "Quadratic",
+    "condition": "Paintings",
+    "split": "train",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "risk",
+      "post_rest",
+      "current_heartrate",
+      "current_heartrate_sq"
+    ],
+    "rows": 317,
+    "participants": 28
+  },
+  {
+    "file": "task2/Quadratic/Paintings_validation.csv",
+    "task": 2,
+    "model": "Quadratic",
+    "condition": "Paintings",
+    "split": "validation",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "risk",
+      "post_rest",
+      "current_heartrate",
+      "current_heartrate_sq"
+    ],
+    "rows": 94,
+    "participants": 8
+  },
+  {
+    "file": "task3/PLSR/Paintings_train.csv",
+    "task": 3,
+    "model": "PLSR",
+    "condition": "Paintings",
+    "split": "train",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "historical_pupilsize",
+      "risk",
+      "current_pupilsize",
+      "post_rest"
+    ],
+    "rows": 389,
+    "participants": 28
+  },
+  {
+    "file": "task3/PLSR/Paintings_validation.csv",
+    "task": 3,
+    "model": "PLSR",
+    "condition": "Paintings",
+    "split": "validation",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "historical_pupilsize",
+      "risk",
+      "current_pupilsize",
+      "post_rest"
+    ],
+    "rows": 105,
+    "participants": 8
+  },
+  {
+    "file": "task4/PLSR/Paintings_train.csv",
+    "task": 4,
+    "model": "PLSR",
+    "condition": "Paintings",
+    "split": "train",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "historical_heartrate",
+      "risk",
+      "current_heartrate",
+      "post_rest",
+      "historical_pupilsize",
+      "current_pupilsize"
+    ],
+    "rows": 315,
+    "participants": 28
+  },
+  {
+    "file": "task4/PLSR/Paintings_validation.csv",
+    "task": 4,
+    "model": "PLSR",
+    "condition": "Paintings",
+    "split": "validation",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "historical_heartrate",
+      "risk",
+      "current_heartrate",
+      "post_rest",
+      "historical_pupilsize",
+      "current_pupilsize"
+    ],
+    "rows": 94,
+    "participants": 8
+  },
+  {
+    "file": "task1/PLSR/Quotes_train.csv",
+    "task": 1,
+    "model": "PLSR",
+    "condition": "Quotes",
+    "split": "train",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "risk",
+      "post_rest"
+    ],
+    "rows": 414,
+    "participants": 41
+  },
+  {
+    "file": "task1/PLSR/Quotes_validation.csv",
+    "task": 1,
+    "model": "PLSR",
+    "condition": "Quotes",
+    "split": "validation",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "risk",
+      "post_rest"
+    ],
+    "rows": 114,
+    "participants": 11
+  },
+  {
+    "file": "task1/Quadratic/Quotes_train.csv",
+    "task": 1,
+    "model": "Quadratic",
+    "condition": "Quotes",
+    "split": "train",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "historical_performance_sq",
+      "risk",
+      "post_rest"
+    ],
+    "rows": 414,
+    "participants": 41
+  },
+  {
+    "file": "task1/Quadratic/Quotes_validation.csv",
+    "task": 1,
+    "model": "Quadratic",
+    "condition": "Quotes",
+    "split": "validation",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "historical_performance_sq",
+      "risk",
+      "post_rest"
+    ],
+    "rows": 114,
+    "participants": 11
+  },
+  {
+    "file": "task2/PLSR/Quotes_train.csv",
+    "task": 2,
+    "model": "PLSR",
+    "condition": "Quotes",
+    "split": "train",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "historical_heartrate",
+      "risk",
+      "current_heartrate",
+      "post_rest"
+    ],
+    "rows": 406,
+    "participants": 41
+  },
+  {
+    "file": "task2/PLSR/Quotes_validation.csv",
+    "task": 2,
+    "model": "PLSR",
+    "condition": "Quotes",
+    "split": "validation",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "historical_heartrate",
+      "risk",
+      "current_heartrate",
+      "post_rest"
+    ],
+    "rows": 105,
+    "participants": 11
+  },
+  {
+    "file": "task2/MLP/Quotes_train.csv",
+    "task": 2,
+    "model": "MLP",
+    "condition": "Quotes",
+    "split": "train",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "risk",
+      "post_rest",
+      "historical_heartrate",
+      "current_heartrate"
+    ],
+    "rows": 406,
+    "participants": 41
+  },
+  {
+    "file": "task2/MLP/Quotes_validation.csv",
+    "task": 2,
+    "model": "MLP",
+    "condition": "Quotes",
+    "split": "validation",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "risk",
+      "post_rest",
+      "historical_heartrate",
+      "current_heartrate"
+    ],
+    "rows": 105,
+    "participants": 11
+  },
+  {
+    "file": "task2/Quadratic/Quotes_train.csv",
+    "task": 2,
+    "model": "Quadratic",
+    "condition": "Quotes",
+    "split": "train",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "risk",
+      "post_rest",
+      "current_heartrate",
+      "current_heartrate_sq"
+    ],
+    "rows": 406,
+    "participants": 41
+  },
+  {
+    "file": "task2/Quadratic/Quotes_validation.csv",
+    "task": 2,
+    "model": "Quadratic",
+    "condition": "Quotes",
+    "split": "validation",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "risk",
+      "post_rest",
+      "current_heartrate",
+      "current_heartrate_sq"
+    ],
+    "rows": 105,
+    "participants": 11
+  },
+  {
+    "file": "task3/PLSR/Quotes_train.csv",
+    "task": 3,
+    "model": "PLSR",
+    "condition": "Quotes",
+    "split": "train",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "historical_pupilsize",
+      "risk",
+      "current_pupilsize",
+      "post_rest"
+    ],
+    "rows": 414,
+    "participants": 41
+  },
+  {
+    "file": "task3/PLSR/Quotes_validation.csv",
+    "task": 3,
+    "model": "PLSR",
+    "condition": "Quotes",
+    "split": "validation",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "historical_pupilsize",
+      "risk",
+      "current_pupilsize",
+      "post_rest"
+    ],
+    "rows": 114,
+    "participants": 11
+  },
+  {
+    "file": "task4/PLSR/Quotes_train.csv",
+    "task": 4,
+    "model": "PLSR",
+    "condition": "Quotes",
+    "split": "train",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "historical_heartrate",
+      "risk",
+      "current_heartrate",
+      "post_rest",
+      "historical_pupilsize",
+      "current_pupilsize"
+    ],
+    "rows": 406,
+    "participants": 41
+  },
+  {
+    "file": "task4/PLSR/Quotes_validation.csv",
+    "task": 4,
+    "model": "PLSR",
+    "condition": "Quotes",
+    "split": "validation",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "historical_heartrate",
+      "risk",
+      "current_heartrate",
+      "post_rest",
+      "historical_pupilsize",
+      "current_pupilsize"
+    ],
+    "rows": 105,
+    "participants": 11
+  },
+  {
+    "file": "task1/PLSR/pooled_train.csv",
+    "task": 1,
+    "model": "PLSR",
+    "condition": "pooled",
+    "split": "train",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "risk",
+      "post_rest",
+      "quotes"
+    ],
+    "rows": 805,
+    "participants": 69
+  },
+  {
+    "file": "task1/PLSR/pooled_validation.csv",
+    "task": 1,
+    "model": "PLSR",
+    "condition": "pooled",
+    "split": "validation",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "risk",
+      "post_rest",
+      "quotes"
+    ],
+    "rows": 219,
+    "participants": 19
+  },
+  {
+    "file": "task1/Quadratic/pooled_train.csv",
+    "task": 1,
+    "model": "Quadratic",
+    "condition": "pooled",
+    "split": "train",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "historical_performance_sq",
+      "risk",
+      "post_rest",
+      "quotes"
+    ],
+    "rows": 805,
+    "participants": 69
+  },
+  {
+    "file": "task1/Quadratic/pooled_validation.csv",
+    "task": 1,
+    "model": "Quadratic",
+    "condition": "pooled",
+    "split": "validation",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "historical_performance_sq",
+      "risk",
+      "post_rest",
+      "quotes"
+    ],
+    "rows": 219,
+    "participants": 19
+  },
+  {
+    "file": "task2/PLSR/pooled_train.csv",
+    "task": 2,
+    "model": "PLSR",
+    "condition": "pooled",
+    "split": "train",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "historical_heartrate",
+      "risk",
+      "current_heartrate",
+      "post_rest",
+      "quotes"
+    ],
+    "rows": 723,
+    "participants": 69
+  },
+  {
+    "file": "task2/PLSR/pooled_validation.csv",
+    "task": 2,
+    "model": "PLSR",
+    "condition": "pooled",
+    "split": "validation",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "historical_heartrate",
+      "risk",
+      "current_heartrate",
+      "post_rest",
+      "quotes"
+    ],
+    "rows": 199,
+    "participants": 19
+  },
+  {
+    "file": "task2/MLP/pooled_train.csv",
+    "task": 2,
+    "model": "MLP",
+    "condition": "pooled",
+    "split": "train",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "risk",
+      "quotes",
+      "post_rest",
+      "historical_heartrate",
+      "current_heartrate"
+    ],
+    "rows": 723,
+    "participants": 69
+  },
+  {
+    "file": "task2/MLP/pooled_validation.csv",
+    "task": 2,
+    "model": "MLP",
+    "condition": "pooled",
+    "split": "validation",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "risk",
+      "quotes",
+      "post_rest",
+      "historical_heartrate",
+      "current_heartrate"
+    ],
+    "rows": 199,
+    "participants": 19
+  },
+  {
+    "file": "task2/Quadratic/pooled_train.csv",
+    "task": 2,
+    "model": "Quadratic",
+    "condition": "pooled",
+    "split": "train",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "risk",
+      "post_rest",
+      "quotes",
+      "current_heartrate",
+      "current_heartrate_sq"
+    ],
+    "rows": 723,
+    "participants": 69
+  },
+  {
+    "file": "task2/Quadratic/pooled_validation.csv",
+    "task": 2,
+    "model": "Quadratic",
+    "condition": "pooled",
+    "split": "validation",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "risk",
+      "post_rest",
+      "quotes",
+      "current_heartrate",
+      "current_heartrate_sq"
+    ],
+    "rows": 199,
+    "participants": 19
+  },
+  {
+    "file": "task3/PLSR/pooled_train.csv",
+    "task": 3,
+    "model": "PLSR",
+    "condition": "pooled",
+    "split": "train",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "historical_pupilsize",
+      "risk",
+      "current_pupilsize",
+      "post_rest",
+      "quotes"
+    ],
+    "rows": 803,
+    "participants": 69
+  },
+  {
+    "file": "task3/PLSR/pooled_validation.csv",
+    "task": 3,
+    "model": "PLSR",
+    "condition": "pooled",
+    "split": "validation",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "historical_pupilsize",
+      "risk",
+      "current_pupilsize",
+      "post_rest",
+      "quotes"
+    ],
+    "rows": 219,
+    "participants": 19
+  },
+  {
+    "file": "task4/PLSR/pooled_train.csv",
+    "task": 4,
+    "model": "PLSR",
+    "condition": "pooled",
+    "split": "train",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "historical_heartrate",
+      "risk",
+      "current_heartrate",
+      "post_rest",
+      "historical_pupilsize",
+      "current_pupilsize",
+      "quotes"
+    ],
+    "rows": 721,
+    "participants": 69
+  },
+  {
+    "file": "task4/PLSR/pooled_validation.csv",
+    "task": 4,
+    "model": "PLSR",
+    "condition": "pooled",
+    "split": "validation",
+    "target": "performance",
+    "features": [
+      "historical_performance",
+      "historical_heartrate",
+      "risk",
+      "current_heartrate",
+      "post_rest",
+      "historical_pupilsize",
+      "current_pupilsize",
+      "quotes"
+    ],
+    "rows": 199,
+    "participants": 19
+  },
+  {
+    "file": "task2/SB_Quadratic/Paintings_train.csv",
+    "task": 2,
+    "model": "SB_Quadratic",
+    "condition": "Paintings",
+    "split": "train",
+    "target": "SB",
+    "features": [
+      "historical_performance",
+      "risk",
+      "post_rest",
+      "current_heartrate",
+      "current_heartrate_sq"
+    ],
+    "rows": 317,
+    "participants": 28
+  },
+  {
+    "file": "task2/SB_Quadratic/Paintings_validation.csv",
+    "task": 2,
+    "model": "SB_Quadratic",
+    "condition": "Paintings",
+    "split": "validation",
+    "target": "SB",
+    "features": [
+      "historical_performance",
+      "risk",
+      "post_rest",
+      "current_heartrate",
+      "current_heartrate_sq"
+    ],
+    "rows": 94,
+    "participants": 8
+  },
+  {
+    "file": "task2/SB_PLSR/Paintings_train.csv",
+    "task": 2,
+    "model": "SB_PLSR",
+    "condition": "Paintings",
+    "split": "train",
+    "target": "SB",
+    "features": [
+      "historical_performance",
+      "risk",
+      "post_rest",
+      "current_heartrate"
+    ],
+    "rows": 317,
+    "participants": 28
+  },
+  {
+    "file": "task2/SB_PLSR/Paintings_validation.csv",
+    "task": 2,
+    "model": "SB_PLSR",
+    "condition": "Paintings",
+    "split": "validation",
+    "target": "SB",
+    "features": [
+      "historical_performance",
+      "risk",
+      "post_rest",
+      "current_heartrate"
+    ],
+    "rows": 94,
+    "participants": 8
+  }
+]

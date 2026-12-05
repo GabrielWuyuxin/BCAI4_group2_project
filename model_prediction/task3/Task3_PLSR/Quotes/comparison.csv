@@ -1,0 +1,3 @@
+﻿components,model,evaluation,task,people,cycles,RMSE,MAE,R2
+1,with_pupil,grouped_10fold,Quotes,41,414,17.5374302235864,13.9665236343365,0.0746971388021604
+1,with_pupil,validation,Quotes,11,114,18.4091513742619,14.7590311342009,0.179574619243033

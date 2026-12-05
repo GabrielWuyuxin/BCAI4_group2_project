@@ -1,0 +1,7 @@
+task_number,model,condition,target,evaluation,cycles,people,RMSE,MAE,R2,inputs_verified,saved_model_verified
+3,PLSR,Paintings,performance,grouped_10fold,389,28,15.828070502385293,12.881701876001996,0.18185366170626815,True,False
+3,PLSR,Paintings,performance,validation,105,8,16.00201631213024,13.628421223888196,0.18144252963367058,True,True
+3,PLSR,Quotes,performance,grouped_10fold,414,41,17.53743022358637,13.966523634336474,0.07469713880216045,True,False
+3,PLSR,Quotes,performance,validation,114,11,18.40915137426195,14.75903113420086,0.17957461924303353,True,True
+3,PLSR,pooled,performance,grouped_10fold,803,69,16.686069436893185,13.47162872363794,0.16767458123576728,True,False
+3,PLSR,pooled,performance,validation,219,19,16.8286584782076,13.936564787662526,0.22675615568001428,True,True

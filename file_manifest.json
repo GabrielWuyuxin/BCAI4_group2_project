@@ -1,0 +1,2303 @@
+{
+  "description": "Source paths are provenance only; runtime uses files within this repository.",
+  "correlation_code_sources": [
+    "work/plot_selected_correlations.R (within-person panels only)",
+    "work/plot_four_within_correlations.R"
+  ],
+  "preprocessing_sources": [
+    "work/count_lagged_cycles.py",
+    "work/split_participants.py",
+    "output/BCAI_Task1-4_Final/task1/task1_cv.py",
+    "output/BCAI_Task1-4_Final/task2/model_data.py",
+    "output/BCAI_Task1-4_Final/task2/task2_cv.py",
+    "output/BCAI_Task1-4_Final/task3/task3_cv.py"
+  ],
+  "files": [
+    {
+      "file": ".gitignore",
+      "bytes": 71,
+      "sha256": "49c7d36482ae13479449e687fa4d63fc2ee5d36ff8f331358004c1aa8e4b8666",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "correlation/01_reward_heart.R",
+      "bytes": 386,
+      "sha256": "7b64620d3413f42e2a5c9b67f59650fce831c4131f486947a671ac16d343d678",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "correlation/01_reward_heart_11pt.pdf",
+      "bytes": 68554,
+      "sha256": "02391d59db28a9e9d8df6fc1a1d90c5e33869c340581e0251aafca8a3df728d8",
+      "source": "output/pdf/figures_11pt/01_reward_heart_11pt.pdf",
+      "source_sha256": "02391d59db28a9e9d8df6fc1a1d90c5e33869c340581e0251aafca8a3df728d8",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "correlation/01_reward_heart_statistics.csv",
+      "bytes": 294,
+      "sha256": "1bf98d5500cfea756bbf202286089bb843493b0eb699e62fd3e9afd306007059",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "correlation/02_heart_performance.R",
+      "bytes": 382,
+      "sha256": "a87ff63caf9753d1ac0518b195a95023bb3722979dbbb224e818951de080c648",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "correlation/02_heart_performance_11pt.pdf",
+      "bytes": 69768,
+      "sha256": "bfc73b2ecaa44794bd35b346c55d2322364ac85382eb297dbad5c5724bf66a26",
+      "source": "output/pdf/figures_11pt/02_heart_performance_11pt.pdf",
+      "source_sha256": "bfc73b2ecaa44794bd35b346c55d2322364ac85382eb297dbad5c5724bf66a26",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "correlation/02_heart_performance_statistics.csv",
+      "bytes": 283,
+      "sha256": "9da4e9e0455faabf811f1cbec3a228718b5c1496c03cf431080e1d651cfc7cf9",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "correlation/03_heart_pupil.R",
+      "bytes": 378,
+      "sha256": "b80fc71cd1452c19945a0dbb92c522bf01c298a040d44b2e94ac925fa7357e3a",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "correlation/03_heart_pupil_11pt.pdf",
+      "bytes": 68533,
+      "sha256": "ef94611ffbc4fc3086e95f01e74b803bc0d997d1a5fb7a4894b39a23a587b6b6",
+      "source": "output/pdf/figures_11pt/03_heart_pupil_11pt.pdf",
+      "source_sha256": "ef94611ffbc4fc3086e95f01e74b803bc0d997d1a5fb7a4894b39a23a587b6b6",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "correlation/03_heart_pupil_statistics.csv",
+      "bytes": 283,
+      "sha256": "06efa8412da7cdb27fa005bf2b2b569faa2cf765b3dae7c94479e0fe4cf389cc",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "correlation/04_reward_pupil.R",
+      "bytes": 382,
+      "sha256": "434c055041495182da9e619eeef2b61491fce9a524f46e2f77fdfe5de40ebe5e",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "correlation/04_reward_pupil_11pt.pdf",
+      "bytes": 69198,
+      "sha256": "59e66b154de55d432f00a5c4d70e6939cf254005a44ee7c12d32f1520bb4580e",
+      "source": "output/pdf/figures_11pt/04_reward_pupil_11pt.pdf",
+      "source_sha256": "59e66b154de55d432f00a5c4d70e6939cf254005a44ee7c12d32f1520bb4580e",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "correlation/04_reward_pupil_statistics.csv",
+      "bytes": 294,
+      "sha256": "fa03b4d51cc08e4c03c10608451a15289daebda57e34fdb8eedde7e6ead01500",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "correlation/05_pupil_performance.R",
+      "bytes": 378,
+      "sha256": "279c3339ded815816af2c67350af4894225ac7d1a7e2b47d236eccd0b8f5723b",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "correlation/05_pupil_performance_11pt.pdf",
+      "bytes": 70129,
+      "sha256": "0b2b69eb3779187cdd127d856d964432a53fd20301809e98b9765dde37cc2ffc",
+      "source": "output/pdf/figures_11pt/05_pupil_performance_11pt.pdf",
+      "source_sha256": "0b2b69eb3779187cdd127d856d964432a53fd20301809e98b9765dde37cc2ffc",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "correlation/05_pupil_performance_statistics.csv",
+      "bytes": 282,
+      "sha256": "f5ff89c8a2b024d57976d6bbfb8255ccf05245f9df7a9925cf440a87eca07454",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "correlation/06_heart_SB.R",
+      "bytes": 356,
+      "sha256": "47b15493b9ba38e1327770f95c05899672355d7faf3d70586b09e3ec89d91fce",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "correlation/06_heart_SB_11pt.pdf",
+      "bytes": 69072,
+      "sha256": "566c5ba1583e95285dabb90b3ae940b948be109296fda16905e6eebff24873df",
+      "source": "output/pdf/figures_11pt/06_heart_SB_11pt.pdf",
+      "source_sha256": "566c5ba1583e95285dabb90b3ae940b948be109296fda16905e6eebff24873df",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "correlation/06_heart_SB_statistics.csv",
+      "bytes": 268,
+      "sha256": "01cd785cb9bde92df621f5287fbeb2e80e8b0ea965a26ec6cb8c27af4b3d31fa",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "correlation/README.md",
+      "bytes": 1506,
+      "sha256": "4b1363d1fae0903887f110d69abf6d25d244f15882ceff722c0c1b0b8bec416b",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "correlation/within_person.R",
+      "bytes": 3135,
+      "sha256": "fe15eae8b5a75f13fcacc239ce4ae8361b505ad870d7774216674a06ec6b9c8c",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data/paintings_eyetracking_example.csv",
+      "bytes": 133688,
+      "sha256": "3eb951c44c348e000617dd12dd63f90ddfbcf7c8fd73cb3bcc9ccdda596f8f26",
+      "origin": "User-provided raw data; unchanged"
+    },
+    {
+      "file": "data/PaintingsBehaviour (1).xlsx",
+      "bytes": 418316,
+      "sha256": "bd3d73a4ee743fb3e5e048972b668b82b29b43c6a28d6d74bdb202bab05f6caf",
+      "origin": "User-provided raw data; unchanged"
+    },
+    {
+      "file": "data/PaintingsHeart(1).xlsx",
+      "bytes": 119756,
+      "sha256": "962222f2f3eadc954105f47e82cc15a4a6069ea7bed3be03189a6623a91d357b",
+      "origin": "User-provided raw data; unchanged"
+    },
+    {
+      "file": "data/PaintingsPupil(1) (1).xlsx",
+      "bytes": 178571,
+      "sha256": "9ffb4e118ace411ff9e2b667313506a8b373811916e6ae51fdf07b395300b4bc",
+      "origin": "User-provided raw data; unchanged"
+    },
+    {
+      "file": "data/quotes_shimmer_example.csv",
+      "bytes": 162426,
+      "sha256": "5edd27407db476781e36fb30da82d1d168afce3db8977e7f699a40729f42e5a6",
+      "origin": "User-provided raw data; unchanged"
+    },
+    {
+      "file": "data/QuotesBehaviour (1).xlsx",
+      "bytes": 388415,
+      "sha256": "23e78c74c16427a5dbe7cebb6e2e4c7abcdaff89c9accc3f21e2a89d468733e9",
+      "origin": "User-provided raw data; unchanged"
+    },
+    {
+      "file": "data/QuotesHeart(1).xlsx",
+      "bytes": 166669,
+      "sha256": "8a08f5b96ecff59312643daa474cab86fd695cc04d326b8720632d34ec9ad927",
+      "origin": "User-provided raw data; unchanged"
+    },
+    {
+      "file": "data/QuotesPupil(1).xlsx",
+      "bytes": 184231,
+      "sha256": "85dc8142c1b111e379b67c25759ced36dbb01ad4f9f455d9a4e816ac48a7c725",
+      "origin": "User-provided raw data; unchanged"
+    },
+    {
+      "file": "data_preprocessing/export_raw_tables.py",
+      "bytes": 955,
+      "sha256": "111075e43e33ef591ce974abfcf75412a34b5b21dfc03f11047aeecabeb5455d",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/model_data.py",
+      "bytes": 3090,
+      "sha256": "a42ed859ea80d23c2c5d7052d865cd884277cc7d10bc3fe99fbb6e47ebed8208",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/prepare_correlation.py",
+      "bytes": 3292,
+      "sha256": "0e06aaa66af9f0abfa1c112ff4b81204eff1e1cab27f54861f9fc6ddc35b9996",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/prepare_model_data.py",
+      "bytes": 3368,
+      "sha256": "18bafd407c2e6599909a7b3aab70e85f024e188c1eb9ca59e397adf63b57e507",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/correlation/lagged_complete_cycles_per_person.csv",
+      "bytes": 6170,
+      "sha256": "7e2ed37a0e51a73def8779ce6e18152c72f153ec29c76494f7fdc6832e64a2f5",
+      "source": "work/table-audit/lagged_complete_cycles_per_person.csv",
+      "source_sha256": "7e2ed37a0e51a73def8779ce6e18152c72f153ec29c76494f7fdc6832e64a2f5",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "data_preprocessing/processed_data/correlation/lagged_complete_cycles_summary.json",
+      "bytes": 1053,
+      "sha256": "2be99bcbd3d46ba3a4458ffeeb9578bb603956f32316f14120206ac1a060cdde",
+      "source": "work/table-audit/lagged_complete_cycles_summary.json",
+      "source_sha256": "2be99bcbd3d46ba3a4458ffeeb9578bb603956f32316f14120206ac1a060cdde",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "data_preprocessing/processed_data/correlation/lagged_reward_physiology_performance.csv",
+      "bytes": 132606,
+      "sha256": "c6a57d2e81bd879bdf0ef083fa565b9e8b3e74f41952c5586671709a6741a09d",
+      "source": "work/table-audit/lagged_reward_physiology_performance.csv",
+      "source_sha256": "c6a57d2e81bd879bdf0ef083fa565b9e8b3e74f41952c5586671709a6741a09d",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "data_preprocessing/processed_data/dataset_inventory.csv",
+      "bytes": 3625,
+      "sha256": "9ebf1d80f79cbac0cec074a9c62e5deae4bf7233c23e87fca4267edd0e879412",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/dataset_manifest.json",
+      "bytes": 17454,
+      "sha256": "984c482259adb678f5af24d21bb4fa69d07bb33b7831b50cfb714970cb7a8d6d",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/participant_train_validation_split.csv",
+      "bytes": 2282,
+      "sha256": "f8d2de899fb87d885d98d462ea0a8d7bd4fb1a4c095be7590cedf36ab0b83444",
+      "source": "work/table-audit/participant_train_validation_split.csv",
+      "source_sha256": "f8d2de899fb87d885d98d462ea0a8d7bd4fb1a4c095be7590cedf36ab0b83444",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "data_preprocessing/processed_data/participant_train_validation_split.json",
+      "bytes": 2400,
+      "sha256": "1db1df41017dd48910f8c874d4ea16107b2a20440f5fa49b4a61c3f1424863de",
+      "source": "work/table-audit/participant_train_validation_split.json",
+      "source_sha256": "1db1df41017dd48910f8c874d4ea16107b2a20440f5fa49b4a61c3f1424863de",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "data_preprocessing/processed_data/source_tables/PaintingsBehaviour.csv",
+      "bytes": 444585,
+      "sha256": "169f18c63894fd68e088f2875366d3fece56fc6b3cfefdb384c8ce155c3ae4fb",
+      "source": "BCAI-group-main/data/PaintingsBehaviour.csv",
+      "source_sha256": "169f18c63894fd68e088f2875366d3fece56fc6b3cfefdb384c8ce155c3ae4fb",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "data_preprocessing/processed_data/source_tables/PaintingsHeart.csv",
+      "bytes": 142825,
+      "sha256": "9b9b1a14fc42cf1452e0239ecf6c3376a4a21b0b47fa500022aad285266caacf",
+      "source": "BCAI-group-main/data/PaintingsHeart.csv",
+      "source_sha256": "9b9b1a14fc42cf1452e0239ecf6c3376a4a21b0b47fa500022aad285266caacf",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "data_preprocessing/processed_data/source_tables/PaintingsPupil.csv",
+      "bytes": 214664,
+      "sha256": "eaef9a17e0b8a575335d0b7acbdb7cec13cd5d51a5e793363046a2ef3c1a7a90",
+      "source": "BCAI-group-main/data/PaintingsPupil.csv",
+      "source_sha256": "eaef9a17e0b8a575335d0b7acbdb7cec13cd5d51a5e793363046a2ef3c1a7a90",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "data_preprocessing/processed_data/source_tables/QuotesBehaviour.csv",
+      "bytes": 425118,
+      "sha256": "fe3880d036e1afc557469e905ba88c55e7c2e8feadb9a3acaaa7c9e9b4c84c20",
+      "source": "BCAI-group-main/data/QuotesBehaviour.csv",
+      "source_sha256": "fe3880d036e1afc557469e905ba88c55e7c2e8feadb9a3acaaa7c9e9b4c84c20",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "data_preprocessing/processed_data/source_tables/QuotesHeart.csv",
+      "bytes": 231882,
+      "sha256": "2c943f9c706a51441f01735f0833c18dd9209ca81761ead981ccf3f1c977e9b8",
+      "source": "BCAI-group-main/data/QuotesHeart.csv",
+      "source_sha256": "2c943f9c706a51441f01735f0833c18dd9209ca81761ead981ccf3f1c977e9b8",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "data_preprocessing/processed_data/source_tables/QuotesPupil.csv",
+      "bytes": 260881,
+      "sha256": "6ef0fdc2c7bc8c2a76c3b66ad2f5c52e22d080359d08c504ba907a25c4255923",
+      "source": "BCAI-group-main/data/QuotesPupil.csv",
+      "source_sha256": "6ef0fdc2c7bc8c2a76c3b66ad2f5c52e22d080359d08c504ba907a25c4255923",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "data_preprocessing/processed_data/task1/PLSR/Paintings_train.csv",
+      "bytes": 17961,
+      "sha256": "369c969d9768a6547d2b0092614899821d3d1cf071f7d610592b3dbef680b423",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task1/PLSR/Paintings_validation.csv",
+      "bytes": 4721,
+      "sha256": "8f62cd339faf2c372beda5265bccf2dfc7971d8dc384d526634af9072e4f6e82",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task1/PLSR/pooled_train.csv",
+      "bytes": 35202,
+      "sha256": "96d0036425307dd51e9372229818e15cf879300b20f8a7ae240c77141d0d6200",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task1/PLSR/pooled_validation.csv",
+      "bytes": 9281,
+      "sha256": "c66ffe801f52075cdf09c410a120ea900256826e6333db0b496f9526bbe9e423",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task1/PLSR/Quotes_train.csv",
+      "bytes": 17345,
+      "sha256": "5de5779eb2d81ad6411f16b4ced49762faca7361beb3e45b8e2dac11ac88ae8e",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task1/PLSR/Quotes_validation.csv",
+      "bytes": 4659,
+      "sha256": "c4074c48cf361b5abc5fc69177eb15e8e29f6a58d7d992a8acd4c077ca0fb7e9",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task1/Quadratic/Paintings_train.csv",
+      "bytes": 22406,
+      "sha256": "7206e3989190cf948c4ab0f97310c9186486c4f8fa83dc36691b90fa59566c27",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task1/Quadratic/Paintings_validation.csv",
+      "bytes": 5939,
+      "sha256": "1f4cd5dfa9b01e8cd76c97a5fbbdeddb9e873d9d0c6fe5d23b869d750bcb4a4a",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task1/Quadratic/pooled_train.csv",
+      "bytes": 44098,
+      "sha256": "fa59a0451e696809dc558b46b95b9b0992197050dc636290704dc801178d41f4",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task1/Quadratic/pooled_validation.csv",
+      "bytes": 11764,
+      "sha256": "df325fcb0255431fcb6d05b236b89439bbe2125b780236f51d0e42648c3352f3",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task1/Quadratic/Quotes_train.csv",
+      "bytes": 21822,
+      "sha256": "35e7f554dda3ace3027f159d0fdd49320b1774c154dcc840f3530a9161333562",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task1/Quadratic/Quotes_validation.csv",
+      "bytes": 5950,
+      "sha256": "b5953c9baa33c6b6dd33495eeb2771fbd6ef998ea6b3c26e66c43c39e9c3234a",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task2/MLP/Paintings_train.csv",
+      "bytes": 18792,
+      "sha256": "424e4687356085d00982e7b92a151330662c8a06b45fb8358f26ea572a265533",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task2/MLP/Paintings_validation.csv",
+      "bytes": 5483,
+      "sha256": "3b920dba1302e95110aae1f59d15ed8db2af69834dfc8c638ace032485f6ad50",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task2/MLP/pooled_train.csv",
+      "bytes": 40720,
+      "sha256": "2d1e979e2dc17f2a43f2be9ece8e69da9cc32327c116e8228222f0c712ec0b3a",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task2/MLP/pooled_validation.csv",
+      "bytes": 10922,
+      "sha256": "5a80ae6fa962a99286abe834fb8b3caed602956718ae61be6e5912c99314e76b",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task2/MLP/Quotes_train.csv",
+      "bytes": 22071,
+      "sha256": "cf4a2ffd6b38425c63708effb11be810c8f3a2990b6800454be713b8abf08e1f",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task2/MLP/Quotes_validation.csv",
+      "bytes": 5577,
+      "sha256": "419385ee3d83bca0c22ae10aaa3ce2d31ee4441fbe5d5f1e4429a9374aabd744",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task2/PLSR/Paintings_train.csv",
+      "bytes": 18792,
+      "sha256": "4ee99784ca79123be041a5eceee165f35680e341ac61b11ffefb12fb5d62a701",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task2/PLSR/Paintings_validation.csv",
+      "bytes": 5483,
+      "sha256": "af60286f881ab5d873e88ca992f32a75bb25dbe17ecc17d277f6a95ca38dcd05",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task2/PLSR/pooled_train.csv",
+      "bytes": 40720,
+      "sha256": "c4d8988c701992be5c4a32fa7a4a038dd5c4beb5c3082d5e4e4f3eacb943806e",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task2/PLSR/pooled_validation.csv",
+      "bytes": 10922,
+      "sha256": "f7d1de08d77bf2e8015f3a66b95e6f3a0b0e07627d29723a599b25651e0587bb",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task2/PLSR/Quotes_train.csv",
+      "bytes": 22071,
+      "sha256": "9911126cff26f2e588d59cbe728d9da055ddfe1a0c12ae105895c099ebc03676",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task2/PLSR/Quotes_validation.csv",
+      "bytes": 5577,
+      "sha256": "e7c764cc13a4238b347265075f1087442fa386359ffd4c90972115c67105c77a",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task2/Quadratic/Paintings_train.csv",
+      "bytes": 16449,
+      "sha256": "52dfc17580368a3bbdcdb625c7cf0249aee948a7d8732aa5e7b7ad4be16aa403",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task2/Quadratic/Paintings_validation.csv",
+      "bytes": 4825,
+      "sha256": "736e5915060873672dcc710b4ad6bb9043a5733bdda1537524e453248f8a7f6c",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task2/Quadratic/pooled_train.csv",
+      "bytes": 35758,
+      "sha256": "1bec993df3c9be1412becb7f5963885c1c9a76fd28c5127f90796551de812e74",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task2/Quadratic/pooled_validation.csv",
+      "bytes": 9613,
+      "sha256": "dbe6847e6082c951f243a7de783245bd4192dbc65b5296e5e2352ee251d7379d",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task2/Quadratic/Quotes_train.csv",
+      "bytes": 19452,
+      "sha256": "4d7e68c01e242c10325031d0b9a1bb3ee207e31de7bc3f96b84738cae212ec4d",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task2/Quadratic/Quotes_validation.csv",
+      "bytes": 4926,
+      "sha256": "788d5909222e4047b7455cf57354855d572c8ffd01a93d48290ee034d0bfcb64",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task2/SB_PLSR/Paintings_train.csv",
+      "bytes": 15439,
+      "sha256": "fbf2fe3252e4a52b2b79a947b603787c5205b2bcfce36afb400da4ceb78d5f44",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task2/SB_PLSR/Paintings_validation.csv",
+      "bytes": 4485,
+      "sha256": "c3e7b17a396f5fbf0a4a9cc5fe5cb80cadc72d5007406082a0f3b27e464fc776",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task2/SB_Quadratic/Paintings_train.csv",
+      "bytes": 16417,
+      "sha256": "8e345a3c5a37b4538d3bdfe93a3ae6de6c9f472ec6b5677aad46da609b699b3d",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task2/SB_Quadratic/Paintings_validation.csv",
+      "bytes": 4796,
+      "sha256": "e1ff852f1239a3e01b30fd425b960f9925f666ac08864b79c3d4e6fb0e48a0b4",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task3/PLSR/Paintings_train.csv",
+      "bytes": 28753,
+      "sha256": "fa6e4352bf31880e5c01795b9d15361dd9bdcbc38ffa10c8d524d219cb17bfb5",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task3/PLSR/Paintings_validation.csv",
+      "bytes": 7661,
+      "sha256": "4538cf14da8705bae019d399f4b9c436bdba2fe4a6b54070a75bff5330e0a6de",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task3/PLSR/pooled_train.csv",
+      "bytes": 60745,
+      "sha256": "f3b0ec7efd16e47e832ac4d2f34eb13d0eacacdeec7c4306829ea539b9e427ee",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task3/PLSR/pooled_validation.csv",
+      "bytes": 16156,
+      "sha256": "344a976f05753998ac14b75518c63d324e5f2be7ad4b154c4bea928196dcee7c",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task3/PLSR/Quotes_train.csv",
+      "bytes": 32135,
+      "sha256": "473525d951074a88b71fd0be7a947286005f93590a66c73e812e86c661d07b5c",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task3/PLSR/Quotes_validation.csv",
+      "bytes": 8633,
+      "sha256": "19a1f908d675f6418558acfa4f9462e8366ee8973c1f8c38684ebab2cea70a3a",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task4/PLSR/Paintings_train.csv",
+      "bytes": 27440,
+      "sha256": "0646a3a9edb825f3a5606efdc6e3aa33326dd7c90c650e6186dc702fbe157871",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task4/PLSR/Paintings_validation.csv",
+      "bytes": 8123,
+      "sha256": "64d18a3b245aa589287f258c16d4f3fb2a3dfe091dd8b702fafa0be4604f169c",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task4/PLSR/pooled_train.csv",
+      "bytes": 63825,
+      "sha256": "0555a9106aa6d1d26ef7c08aaa102946bc6090c61a2f1a9eb70fa4f8518acfac",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task4/PLSR/pooled_validation.csv",
+      "bytes": 17189,
+      "sha256": "08f24993188726fa4dd0810de5a05c7925525bf2dad645c507602f5d324d37fd",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task4/PLSR/Quotes_train.csv",
+      "bytes": 36567,
+      "sha256": "d430d95321483185238753553b7d831d9e4eda8bb27126251507334e36d8a91b",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/processed_data/task4/PLSR/Quotes_validation.csv",
+      "bytes": 9243,
+      "sha256": "840d94797d0ae4b79f33ffbbb594c89c95aacadef3264b22bc5b7e4e76b1cace",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/README.md",
+      "bytes": 1977,
+      "sha256": "98371f369edb9210f78e2f9ceedba03959c3f80992be0ec86ea5a23ac69ffdbf",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/split_participants.py",
+      "bytes": 1654,
+      "sha256": "ad959103a4b7f925f5115d0e357bf8f6e4915256f188c211738606138bf210fc",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/task1_cv.py",
+      "bytes": 2969,
+      "sha256": "c059d5138ff84abdffda6cc090b804f92ced9d19ea1db98c6de5b63f96fd3107",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/task2_cv.py",
+      "bytes": 3257,
+      "sha256": "50003ae55cb4598469a682f6c7c4cda5f4585b6315c304e2369de809a6069258",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "data_preprocessing/task3_cv.py",
+      "bytes": 5402,
+      "sha256": "67c4bc8e7c96be35693f024990fa43aa930ed475908c5dba6ffe9a289b21e460",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "model_prediction/predict_saved.py",
+      "bytes": 3328,
+      "sha256": "aa9434f7d8298034b0144d0aa05e75e814faa5e24c451477a7ecda4ef3bd822a",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "model_prediction/task1/compare_tasks.py",
+      "bytes": 6056,
+      "sha256": "c3ae67895fe67b084f8e68479ad2463508d8764ff768c35371eed16b7c0348ae",
+      "source": "output/BCAI_Task1-4_Final/task1/compare_tasks.py",
+      "source_sha256": "c3ae67895fe67b084f8e68479ad2463508d8764ff768c35371eed16b7c0348ae",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/cv_fold_metrics.csv",
+      "bytes": 5783,
+      "sha256": "93aef6c6ca1a5d8df8066f1fb8e847a505d7da5c19f99a36bcc300e4bd194a1c",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "model_prediction/task1/README.md",
+      "bytes": 659,
+      "sha256": "58d38d3c60095bf032d041de538dd49ca3163805592772e6b2698d3539038cdc",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "model_prediction/task1/Task1_10fold_summary.csv",
+      "bytes": 1053,
+      "sha256": "9d2666bd5d03ee20951a10f403128056044c4cd6ce106fe2639c54780fda314a",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_10fold_summary.csv",
+      "source_sha256": "9d2666bd5d03ee20951a10f403128056044c4cd6ce106fe2639c54780fda314a",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/common_sample_metrics.csv",
+      "bytes": 3103,
+      "sha256": "10ff63ea8bbe366b35317d536d98f3c22936727fbaac3adb03d424e01d926aad",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/common_sample_metrics.csv",
+      "source_sha256": "10ff63ea8bbe366b35317d536d98f3c22936727fbaac3adb03d424e01d926aad",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/Paintings_Task2_MLP_cv_paired_predictions.csv",
+      "bytes": 20236,
+      "sha256": "1acf9b541f83c5bd8485a7b90dae6bf571d5ab73bbc47f5810dc6979c7244f24",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/Paintings_Task2_MLP_cv_paired_predictions.csv",
+      "source_sha256": "1acf9b541f83c5bd8485a7b90dae6bf571d5ab73bbc47f5810dc6979c7244f24",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/Paintings_Task2_MLP_validation_paired_predictions.csv",
+      "bytes": 5900,
+      "sha256": "9bc143d21c5d1fc0babf73e4efe2494ac26f622852f1a260f1dd64809bd0b892",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/Paintings_Task2_MLP_validation_paired_predictions.csv",
+      "source_sha256": "9bc143d21c5d1fc0babf73e4efe2494ac26f622852f1a260f1dd64809bd0b892",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/Paintings_Task2_PLSR_cv_paired_predictions.csv",
+      "bytes": 20233,
+      "sha256": "a0234fdc738346eec9a809e14baca86887422c6a3c8832693a3cb7974b2db4ac",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/Paintings_Task2_PLSR_cv_paired_predictions.csv",
+      "source_sha256": "a0234fdc738346eec9a809e14baca86887422c6a3c8832693a3cb7974b2db4ac",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/Paintings_Task2_PLSR_validation_paired_predictions.csv",
+      "bytes": 5899,
+      "sha256": "07a89b8cb864356ae41be0135037c09e83162d94c358a03673a3b3f3cda2f1cf",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/Paintings_Task2_PLSR_validation_paired_predictions.csv",
+      "source_sha256": "07a89b8cb864356ae41be0135037c09e83162d94c358a03673a3b3f3cda2f1cf",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/Paintings_Task2_QR_cv_paired_predictions.csv",
+      "bytes": 20236,
+      "sha256": "b828a156764bbfef9607cfa2bc41b607b220b62d21308b29dfe72c924392d61d",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/Paintings_Task2_QR_cv_paired_predictions.csv",
+      "source_sha256": "b828a156764bbfef9607cfa2bc41b607b220b62d21308b29dfe72c924392d61d",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/Paintings_Task2_QR_validation_paired_predictions.csv",
+      "bytes": 5896,
+      "sha256": "9c88a07953cef403c86d263db4e7549e3421e20a7a880721065d2014c79c9fc6",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/Paintings_Task2_QR_validation_paired_predictions.csv",
+      "source_sha256": "9c88a07953cef403c86d263db4e7549e3421e20a7a880721065d2014c79c9fc6",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/Paintings_Task3_PLSR_cv_paired_predictions.csv",
+      "bytes": 24834,
+      "sha256": "5f0e7611c4fa04ca0d1df4f837e9e5a3bf74c07ebbffec22e79758702d287b16",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/Paintings_Task3_PLSR_cv_paired_predictions.csv",
+      "source_sha256": "5f0e7611c4fa04ca0d1df4f837e9e5a3bf74c07ebbffec22e79758702d287b16",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/Paintings_Task3_PLSR_validation_paired_predictions.csv",
+      "bytes": 6596,
+      "sha256": "59c5d7ca0705a04bb5d314ac844168ce474a19f5980ff6cab9c1210a2f93c4a3",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/Paintings_Task3_PLSR_validation_paired_predictions.csv",
+      "source_sha256": "59c5d7ca0705a04bb5d314ac844168ce474a19f5980ff6cab9c1210a2f93c4a3",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/PLSR/Paintings_Task2_MLP_cv_paired_predictions.csv",
+      "bytes": 20245,
+      "sha256": "cd1ce45ef20f2fb2f9de9cc8d231b37d4019165b10d2351c3c44379de83f42b2",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/PLSR/Paintings_Task2_MLP_cv_paired_predictions.csv",
+      "source_sha256": "cd1ce45ef20f2fb2f9de9cc8d231b37d4019165b10d2351c3c44379de83f42b2",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/PLSR/Paintings_Task2_MLP_validation_paired_predictions.csv",
+      "bytes": 5897,
+      "sha256": "3127af3f3336a1e9d107eae099547cdf8c71af86101ca00bc2942899dae6c519",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/PLSR/Paintings_Task2_MLP_validation_paired_predictions.csv",
+      "source_sha256": "3127af3f3336a1e9d107eae099547cdf8c71af86101ca00bc2942899dae6c519",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/PLSR/Paintings_Task2_PLSR_cv_paired_predictions.csv",
+      "bytes": 20242,
+      "sha256": "eea8b331faf030b0131d6932970f4a959b236bbd816932a44afec1931d8bf080",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/PLSR/Paintings_Task2_PLSR_cv_paired_predictions.csv",
+      "source_sha256": "eea8b331faf030b0131d6932970f4a959b236bbd816932a44afec1931d8bf080",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/PLSR/Paintings_Task2_PLSR_validation_paired_predictions.csv",
+      "bytes": 5896,
+      "sha256": "62db89ae6c7bb20b3ce2949a8bd6981ade9da53d68d04c6bc6a32044c7f60f55",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/PLSR/Paintings_Task2_PLSR_validation_paired_predictions.csv",
+      "source_sha256": "62db89ae6c7bb20b3ce2949a8bd6981ade9da53d68d04c6bc6a32044c7f60f55",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/PLSR/Paintings_Task2_QR_cv_paired_predictions.csv",
+      "bytes": 20245,
+      "sha256": "c5414395002f7c50848ced22401340ede7fe65754b61da33519cbf51e88d868a",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/PLSR/Paintings_Task2_QR_cv_paired_predictions.csv",
+      "source_sha256": "c5414395002f7c50848ced22401340ede7fe65754b61da33519cbf51e88d868a",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/PLSR/Paintings_Task2_QR_validation_paired_predictions.csv",
+      "bytes": 5893,
+      "sha256": "e46ede81aa38fa5ac1d207766ad9acd6e9e41e448a6c02c4a38d87ec5dd462d3",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/PLSR/Paintings_Task2_QR_validation_paired_predictions.csv",
+      "source_sha256": "e46ede81aa38fa5ac1d207766ad9acd6e9e41e448a6c02c4a38d87ec5dd462d3",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/PLSR/Paintings_Task3_PLSR_cv_paired_predictions.csv",
+      "bytes": 24845,
+      "sha256": "44edc3eaa628090e5aaf9197363e7503ab9a29f568c6b97729a564c48c863a3a",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/PLSR/Paintings_Task3_PLSR_cv_paired_predictions.csv",
+      "source_sha256": "44edc3eaa628090e5aaf9197363e7503ab9a29f568c6b97729a564c48c863a3a",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/PLSR/Paintings_Task3_PLSR_validation_paired_predictions.csv",
+      "bytes": 6595,
+      "sha256": "3c0f29b919de8ee4b1278c799d7a0169b04d46aaa4ce39d26307bb801f6c5301",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/PLSR/Paintings_Task3_PLSR_validation_paired_predictions.csv",
+      "source_sha256": "3c0f29b919de8ee4b1278c799d7a0169b04d46aaa4ce39d26307bb801f6c5301",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/PLSR/pooled_Task2_MLP_cv_paired_predictions.csv",
+      "bytes": 44738,
+      "sha256": "82fa999670eb9abe42c8b8acc2fb8a10cf2e7588141ba7b73c29d80789c589a0",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/PLSR/pooled_Task2_MLP_cv_paired_predictions.csv",
+      "source_sha256": "82fa999670eb9abe42c8b8acc2fb8a10cf2e7588141ba7b73c29d80789c589a0",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/PLSR/pooled_Task2_MLP_validation_paired_predictions.csv",
+      "bytes": 12044,
+      "sha256": "f36c3a7d27c872d5ac0ea81fe912397144a1bc5f556df5e7809c127d4ae1f16d",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/PLSR/pooled_Task2_MLP_validation_paired_predictions.csv",
+      "source_sha256": "f36c3a7d27c872d5ac0ea81fe912397144a1bc5f556df5e7809c127d4ae1f16d",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/PLSR/pooled_Task2_PLSR_cv_paired_predictions.csv",
+      "bytes": 44759,
+      "sha256": "79bfc5713735e3368ffa07f5e57e50981058d3cff97c351e018824727ac92b9d",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/PLSR/pooled_Task2_PLSR_cv_paired_predictions.csv",
+      "source_sha256": "79bfc5713735e3368ffa07f5e57e50981058d3cff97c351e018824727ac92b9d",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/PLSR/pooled_Task2_PLSR_validation_paired_predictions.csv",
+      "bytes": 12043,
+      "sha256": "12caf74813580d304e4e59ca47c00ce0bca78130d39c6a13361d742f5fd18a0c",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/PLSR/pooled_Task2_PLSR_validation_paired_predictions.csv",
+      "source_sha256": "12caf74813580d304e4e59ca47c00ce0bca78130d39c6a13361d742f5fd18a0c",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/PLSR/pooled_Task2_QR_cv_paired_predictions.csv",
+      "bytes": 44740,
+      "sha256": "a133a9dcc5350ef3275a4e7b778f71b8e519ea71ca68f17ad9ef69c54300d934",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/PLSR/pooled_Task2_QR_cv_paired_predictions.csv",
+      "source_sha256": "a133a9dcc5350ef3275a4e7b778f71b8e519ea71ca68f17ad9ef69c54300d934",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/PLSR/pooled_Task2_QR_validation_paired_predictions.csv",
+      "bytes": 12046,
+      "sha256": "708057e51cf302d80af72375c8bdb4ece921544a4c2154addea58ca1fab30183",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/PLSR/pooled_Task2_QR_validation_paired_predictions.csv",
+      "source_sha256": "708057e51cf302d80af72375c8bdb4ece921544a4c2154addea58ca1fab30183",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/PLSR/pooled_Task3_PLSR_cv_paired_predictions.csv",
+      "bytes": 49820,
+      "sha256": "ead05e74887ea729fcb3dee2b4867648b90edb7a4f7e37ab50a51361381277d1",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/PLSR/pooled_Task3_PLSR_cv_paired_predictions.csv",
+      "source_sha256": "ead05e74887ea729fcb3dee2b4867648b90edb7a4f7e37ab50a51361381277d1",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/PLSR/pooled_Task3_PLSR_validation_paired_predictions.csv",
+      "bytes": 13259,
+      "sha256": "dabebd602e2c23157673c15d91fd9f5183e175671d684607c6f9d1c9c0c52e05",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/PLSR/pooled_Task3_PLSR_validation_paired_predictions.csv",
+      "source_sha256": "dabebd602e2c23157673c15d91fd9f5183e175671d684607c6f9d1c9c0c52e05",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/PLSR/Quotes_Task2_MLP_cv_paired_predictions.csv",
+      "bytes": 24581,
+      "sha256": "0ff9fc81ab25800d01f2c0774bdc3ad4e16a36aa5efef15da798635a0cd61b02",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/PLSR/Quotes_Task2_MLP_cv_paired_predictions.csv",
+      "source_sha256": "0ff9fc81ab25800d01f2c0774bdc3ad4e16a36aa5efef15da798635a0cd61b02",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/PLSR/Quotes_Task2_MLP_validation_paired_predictions.csv",
+      "bytes": 6215,
+      "sha256": "38d208b5627a033ed287e226f588e49f589cc6feddefe28670fd64a45f7d70d9",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/PLSR/Quotes_Task2_MLP_validation_paired_predictions.csv",
+      "source_sha256": "38d208b5627a033ed287e226f588e49f589cc6feddefe28670fd64a45f7d70d9",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/PLSR/Quotes_Task2_PLSR_cv_paired_predictions.csv",
+      "bytes": 24584,
+      "sha256": "1ae244296d29f358a43d77c0dc146ec7dbcd2dd08e93af19a0ead67c2f2fe959",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/PLSR/Quotes_Task2_PLSR_cv_paired_predictions.csv",
+      "source_sha256": "1ae244296d29f358a43d77c0dc146ec7dbcd2dd08e93af19a0ead67c2f2fe959",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/PLSR/Quotes_Task2_PLSR_validation_paired_predictions.csv",
+      "bytes": 6214,
+      "sha256": "bbab1a0314568214d48827c38358bc17f8e6e3a05b2c780548d6303d41e172b1",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/PLSR/Quotes_Task2_PLSR_validation_paired_predictions.csv",
+      "source_sha256": "bbab1a0314568214d48827c38358bc17f8e6e3a05b2c780548d6303d41e172b1",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/PLSR/Quotes_Task2_QR_cv_paired_predictions.csv",
+      "bytes": 24578,
+      "sha256": "a1b80e5d3a1a3c6bfd35bf2bb8b0297373a60e01a845bf968755d3d322f4c19b",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/PLSR/Quotes_Task2_QR_cv_paired_predictions.csv",
+      "source_sha256": "a1b80e5d3a1a3c6bfd35bf2bb8b0297373a60e01a845bf968755d3d322f4c19b",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/PLSR/Quotes_Task2_QR_validation_paired_predictions.csv",
+      "bytes": 6218,
+      "sha256": "39263f1b390d7d3db3fec7a6a6a29ca525175117b33fcd370f367d35d71f22f3",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/PLSR/Quotes_Task2_QR_validation_paired_predictions.csv",
+      "source_sha256": "39263f1b390d7d3db3fec7a6a6a29ca525175117b33fcd370f367d35d71f22f3",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/PLSR/Quotes_Task3_PLSR_cv_paired_predictions.csv",
+      "bytes": 25092,
+      "sha256": "c95c28c369155d74ff14d9874a5732d338d2b67dc16a9c248d2964b7fc77e330",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/PLSR/Quotes_Task3_PLSR_cv_paired_predictions.csv",
+      "source_sha256": "c95c28c369155d74ff14d9874a5732d338d2b67dc16a9c248d2964b7fc77e330",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/PLSR/Quotes_Task3_PLSR_validation_paired_predictions.csv",
+      "bytes": 6742,
+      "sha256": "9c12b2ea2d670f64f70353212733565d458e58684e4be9d9504008d40ce8d0c3",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/PLSR/Quotes_Task3_PLSR_validation_paired_predictions.csv",
+      "source_sha256": "9c12b2ea2d670f64f70353212733565d458e58684e4be9d9504008d40ce8d0c3",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/pooled_Task2_MLP_cv_paired_predictions.csv",
+      "bytes": 44747,
+      "sha256": "4d2f8c360b128c8bfcde037c499b6ccc9ddb578f0c425ff3bdc4655ab975a7b7",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/pooled_Task2_MLP_cv_paired_predictions.csv",
+      "source_sha256": "4d2f8c360b128c8bfcde037c499b6ccc9ddb578f0c425ff3bdc4655ab975a7b7",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/pooled_Task2_MLP_validation_paired_predictions.csv",
+      "bytes": 12035,
+      "sha256": "7886f690e842139f22929fe5865fc75b717961a6a5c79b74683159fb7220fc10",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/pooled_Task2_MLP_validation_paired_predictions.csv",
+      "source_sha256": "7886f690e842139f22929fe5865fc75b717961a6a5c79b74683159fb7220fc10",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/pooled_Task2_PLSR_cv_paired_predictions.csv",
+      "bytes": 44768,
+      "sha256": "335430820d30db10c0a29db4ca75ed3402b322a846684865d2e9f67b32dca8aa",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/pooled_Task2_PLSR_cv_paired_predictions.csv",
+      "source_sha256": "335430820d30db10c0a29db4ca75ed3402b322a846684865d2e9f67b32dca8aa",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/pooled_Task2_PLSR_validation_paired_predictions.csv",
+      "bytes": 12034,
+      "sha256": "8bdb40339d9bbc7a336640c7d3fb7a6c0f52bd742800f48778b8c74b670821b1",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/pooled_Task2_PLSR_validation_paired_predictions.csv",
+      "source_sha256": "8bdb40339d9bbc7a336640c7d3fb7a6c0f52bd742800f48778b8c74b670821b1",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/pooled_Task2_QR_cv_paired_predictions.csv",
+      "bytes": 44749,
+      "sha256": "48ab86f9837321242c47d38065b0e1917ff404a4c494455e4570f447c170fb46",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/pooled_Task2_QR_cv_paired_predictions.csv",
+      "source_sha256": "48ab86f9837321242c47d38065b0e1917ff404a4c494455e4570f447c170fb46",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/pooled_Task2_QR_validation_paired_predictions.csv",
+      "bytes": 12037,
+      "sha256": "af724741740df336d862953af5b3c3c21c9dd2e9ba8e3bad001157d154390f1f",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/pooled_Task2_QR_validation_paired_predictions.csv",
+      "source_sha256": "af724741740df336d862953af5b3c3c21c9dd2e9ba8e3bad001157d154390f1f",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/pooled_Task3_PLSR_cv_paired_predictions.csv",
+      "bytes": 49830,
+      "sha256": "01ce97fd3433293c24b9e0216323bbec6eff3fab61c5dd920af380e535127fa5",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/pooled_Task3_PLSR_cv_paired_predictions.csv",
+      "source_sha256": "01ce97fd3433293c24b9e0216323bbec6eff3fab61c5dd920af380e535127fa5",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/pooled_Task3_PLSR_validation_paired_predictions.csv",
+      "bytes": 13251,
+      "sha256": "37aed1192475e9f6079ddffc631c2b0243aaa819f540d2b0a97c98cff86ac485",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/pooled_Task3_PLSR_validation_paired_predictions.csv",
+      "source_sha256": "37aed1192475e9f6079ddffc631c2b0243aaa819f540d2b0a97c98cff86ac485",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/Quotes_Task2_MLP_cv_paired_predictions.csv",
+      "bytes": 24582,
+      "sha256": "80da27a3f802f95c18a9ffaf5af4ecbe934469b57d54d6251c0a878bfee762b4",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/Quotes_Task2_MLP_cv_paired_predictions.csv",
+      "source_sha256": "80da27a3f802f95c18a9ffaf5af4ecbe934469b57d54d6251c0a878bfee762b4",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/Quotes_Task2_MLP_validation_paired_predictions.csv",
+      "bytes": 6220,
+      "sha256": "2c214f1c3d8304d8d3c0c147b0b9edb3b66a1fa26ab312a833dc5e763922d34c",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/Quotes_Task2_MLP_validation_paired_predictions.csv",
+      "source_sha256": "2c214f1c3d8304d8d3c0c147b0b9edb3b66a1fa26ab312a833dc5e763922d34c",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/Quotes_Task2_PLSR_cv_paired_predictions.csv",
+      "bytes": 24585,
+      "sha256": "a2d1c2d39068adfeec353d5a14b8240eaedcb2b9bd07ebaabff51bcbcfdf828d",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/Quotes_Task2_PLSR_cv_paired_predictions.csv",
+      "source_sha256": "a2d1c2d39068adfeec353d5a14b8240eaedcb2b9bd07ebaabff51bcbcfdf828d",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/Quotes_Task2_PLSR_validation_paired_predictions.csv",
+      "bytes": 6219,
+      "sha256": "8101ca696770b1ddd4da207aee30345c77e9e81fd63e26afde5e1a8faf544c17",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/Quotes_Task2_PLSR_validation_paired_predictions.csv",
+      "source_sha256": "8101ca696770b1ddd4da207aee30345c77e9e81fd63e26afde5e1a8faf544c17",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/Quotes_Task2_QR_cv_paired_predictions.csv",
+      "bytes": 24579,
+      "sha256": "8492262913f318b2b53a39ebc846fe9821f8809ac2bad28899c6d3f82e2b5e10",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/Quotes_Task2_QR_cv_paired_predictions.csv",
+      "source_sha256": "8492262913f318b2b53a39ebc846fe9821f8809ac2bad28899c6d3f82e2b5e10",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/Quotes_Task2_QR_validation_paired_predictions.csv",
+      "bytes": 6223,
+      "sha256": "82430462ae2f8b4efe468112e97b1550284f87d522843b3155aa341be310124f",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/Quotes_Task2_QR_validation_paired_predictions.csv",
+      "source_sha256": "82430462ae2f8b4efe468112e97b1550284f87d522843b3155aa341be310124f",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/Quotes_Task3_PLSR_cv_paired_predictions.csv",
+      "bytes": 25092,
+      "sha256": "1c4ddb90536af159b6709c846be4c8525a623bdb7a67eccdb759342c194dd730",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/Quotes_Task3_PLSR_cv_paired_predictions.csv",
+      "source_sha256": "1c4ddb90536af159b6709c846be4c8525a623bdb7a67eccdb759342c194dd730",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_comparisons/Quotes_Task3_PLSR_validation_paired_predictions.csv",
+      "bytes": 6746,
+      "sha256": "99d90a4224c84d178b9cd9e61d93c2356ecab35b8e447b955dcc4c897727d0b5",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_comparisons/Quotes_Task3_PLSR_validation_paired_predictions.csv",
+      "source_sha256": "99d90a4224c84d178b9cd9e61d93c2356ecab35b8e447b955dcc4c897727d0b5",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/task1_cv.py",
+      "bytes": 216,
+      "sha256": "ff12b9424888b44bbdf9adfbe307fb89e312be5b4155e48d46ea9cbd4f8606f5",
+      "source": "output/BCAI_Task1-4_Final/task1/task1_cv.py",
+      "source_sha256": "7ca94ff1e0f095e0c0721e2647ebd167a831a8f0a2121867e735a68b6c386f39",
+      "unchanged_from_source": false
+    },
+    {
+      "file": "model_prediction/task1/Task1_PLSR/fit_plsr.py",
+      "bytes": 1758,
+      "sha256": "89a8b1a032ea2697ff1c6499f030f6a1a3e3bbb1aebd9a2d0e728ea162095bd5",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_PLSR/fit_plsr.py",
+      "source_sha256": "89a8b1a032ea2697ff1c6499f030f6a1a3e3bbb1aebd9a2d0e728ea162095bd5",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_PLSR/Paintings/coefficients.csv",
+      "bytes": 145,
+      "sha256": "bda0a2e97ed79520f0d53a3e13734bb3ff8879fa0d6685695c631146a4bfaea3",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_PLSR/Paintings/coefficients.csv",
+      "source_sha256": "bda0a2e97ed79520f0d53a3e13734bb3ff8879fa0d6685695c631146a4bfaea3",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_PLSR/Paintings/comparison.csv",
+      "bytes": 241,
+      "sha256": "42ad2deff3d67b73b134c5fa140d186fff0ba6caaaa2994523705f0f66ed5705",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_PLSR/Paintings/comparison.csv",
+      "source_sha256": "42ad2deff3d67b73b134c5fa140d186fff0ba6caaaa2994523705f0f66ed5705",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_PLSR/Paintings/component_selection.csv",
+      "bytes": 188,
+      "sha256": "011e8ea02533316d3dc88d4cab53051241bbf339b3d571421ed80ec16409bc38",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_PLSR/Paintings/component_selection.csv",
+      "source_sha256": "011e8ea02533316d3dc88d4cab53051241bbf339b3d571421ed80ec16409bc38",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_PLSR/Paintings/training_cv_predictions.csv",
+      "bytes": 24578,
+      "sha256": "2b5b7005ec230046012a95ff9c114fe3f624cdfc05eb1480f49952b3b9c51a17",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_PLSR/Paintings/training_cv_predictions.csv",
+      "source_sha256": "2b5b7005ec230046012a95ff9c114fe3f624cdfc05eb1480f49952b3b9c51a17",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_PLSR/Paintings/validation_predictions.csv",
+      "bytes": 6504,
+      "sha256": "8c60d7bcdc504f45655f27de61a9bddb29a4b0f8e8438a85d7b8efdf68fbe585",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_PLSR/Paintings/validation_predictions.csv",
+      "source_sha256": "8c60d7bcdc504f45655f27de61a9bddb29a4b0f8e8438a85d7b8efdf68fbe585",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_PLSR/pooled/coefficients.csv",
+      "bytes": 173,
+      "sha256": "d6873d6b5f96a5caf76f04d265dfb9c46b7818d43e9adea641fbcb1827738742",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_PLSR/pooled/coefficients.csv",
+      "source_sha256": "d6873d6b5f96a5caf76f04d265dfb9c46b7818d43e9adea641fbcb1827738742",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_PLSR/pooled/comparison.csv",
+      "bytes": 589,
+      "sha256": "e6ef276878f7e25b32671b119c8302241d97dc1df1459c6b2d5f3fda3ef4b4a1",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_PLSR/pooled/comparison.csv",
+      "source_sha256": "e6ef276878f7e25b32671b119c8302241d97dc1df1459c6b2d5f3fda3ef4b4a1",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_PLSR/pooled/component_selection.csv",
+      "bytes": 247,
+      "sha256": "f8b15904142aed5954fc68f3448ae8546b220a5017ef2c2a5afa7c747b8d0fa0",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_PLSR/pooled/component_selection.csv",
+      "source_sha256": "f8b15904142aed5954fc68f3448ae8546b220a5017ef2c2a5afa7c747b8d0fa0",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_PLSR/pooled/training_cv_predictions.csv",
+      "bytes": 48811,
+      "sha256": "64bae6901f6614d5a6f53e4be66054882ac58ce4f3fd751eb9df9767120dc9df",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_PLSR/pooled/training_cv_predictions.csv",
+      "source_sha256": "64bae6901f6614d5a6f53e4be66054882ac58ce4f3fd751eb9df9767120dc9df",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_PLSR/pooled/validation_predictions.csv",
+      "bytes": 13005,
+      "sha256": "16b80b15ef51e0534bc71d9683c2c348736400c14701384e56637362b940da8b",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_PLSR/pooled/validation_predictions.csv",
+      "source_sha256": "16b80b15ef51e0534bc71d9683c2c348736400c14701384e56637362b940da8b",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_PLSR/Quotes/coefficients.csv",
+      "bytes": 146,
+      "sha256": "6a707debeb7626dbb7e57767df799894cb7242353f78aea13efa4347e68ba10e",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_PLSR/Quotes/coefficients.csv",
+      "source_sha256": "6a707debeb7626dbb7e57767df799894cb7242353f78aea13efa4347e68ba10e",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_PLSR/Quotes/comparison.csv",
+      "bytes": 238,
+      "sha256": "6b213c3f9573ee1d16fe5405326e17fa320b196d11b2c161d64a3bcd9db39511",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_PLSR/Quotes/comparison.csv",
+      "source_sha256": "6b213c3f9573ee1d16fe5405326e17fa320b196d11b2c161d64a3bcd9db39511",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_PLSR/Quotes/component_selection.csv",
+      "bytes": 195,
+      "sha256": "243f56513c895ca4edec2c14425cc95ab3c87171889740b8b35e2a4fc3b80121",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_PLSR/Quotes/component_selection.csv",
+      "source_sha256": "243f56513c895ca4edec2c14425cc95ab3c87171889740b8b35e2a4fc3b80121",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_PLSR/Quotes/training_cv_predictions.csv",
+      "bytes": 24335,
+      "sha256": "9646c4a16ca781cfee934af0ce868f2eefd829e7098ead164b7697ca04f9610e",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_PLSR/Quotes/training_cv_predictions.csv",
+      "source_sha256": "9646c4a16ca781cfee934af0ce868f2eefd829e7098ead164b7697ca04f9610e",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_PLSR/Quotes/validation_predictions.csv",
+      "bytes": 6591,
+      "sha256": "5a0ded60bbd6bfb662ec8101d3fb0a8af5a0e0abef8084cb39f8770c7f28b073",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_PLSR/Quotes/validation_predictions.csv",
+      "source_sha256": "5a0ded60bbd6bfb662ec8101d3fb0a8af5a0e0abef8084cb39f8770c7f28b073",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_PLSR/verification.json",
+      "bytes": 439,
+      "sha256": "0901fa0b678a417d1a916c6a9dd498a916dd51c1ab26420fb015173c6c257692",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_PLSR/verification.json",
+      "source_sha256": "0901fa0b678a417d1a916c6a9dd498a916dd51c1ab26420fb015173c6c257692",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_PLSR_vs_Task2_Task3.csv",
+      "bytes": 5152,
+      "sha256": "d0506919a8043cc02d6485a7a147bcc23ecabd5fcedc670fe82f9898b068f06a",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_PLSR_vs_Task2_Task3.csv",
+      "source_sha256": "d0506919a8043cc02d6485a7a147bcc23ecabd5fcedc670fe82f9898b068f06a",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_QR_vs_Task2_Task3.csv",
+      "bytes": 5143,
+      "sha256": "ee4fd4645c4cdb1cd3e060ef1df3996376abe6df42769df8de4e0370d072cbb3",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_QR_vs_Task2_Task3.csv",
+      "source_sha256": "ee4fd4645c4cdb1cd3e060ef1df3996376abe6df42769df8de4e0370d072cbb3",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_Quadratic/fit_quadratic.py",
+      "bytes": 1843,
+      "sha256": "f9fae51a9a225ce781e9105992096e5262edb3bdc307021584a9032ba3ddb76b",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_Quadratic/fit_quadratic.py",
+      "source_sha256": "f9fae51a9a225ce781e9105992096e5262edb3bdc307021584a9032ba3ddb76b",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_Quadratic/Paintings/coefficients.csv",
+      "bytes": 180,
+      "sha256": "b4db00018662bbf973437b6aa0a71428a4f96a61e95f93636ef9d61bac00d49c",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_Quadratic/Paintings/coefficients.csv",
+      "source_sha256": "b4db00018662bbf973437b6aa0a71428a4f96a61e95f93636ef9d61bac00d49c",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_Quadratic/Paintings/comparison.csv",
+      "bytes": 223,
+      "sha256": "0d8d9c8a3f802d608c24547afe20012e36ad71f9fe1d4f6cdafd5427c6fad746",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_Quadratic/Paintings/comparison.csv",
+      "source_sha256": "0d8d9c8a3f802d608c24547afe20012e36ad71f9fe1d4f6cdafd5427c6fad746",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_Quadratic/Paintings/training_cv_predictions.csv",
+      "bytes": 29011,
+      "sha256": "675efd61171f5be8ad826d175eb79837332bb3e5daca52443f18ebbf3c9b2949",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_Quadratic/Paintings/training_cv_predictions.csv",
+      "source_sha256": "675efd61171f5be8ad826d175eb79837332bb3e5daca52443f18ebbf3c9b2949",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_Quadratic/Paintings/validation_predictions.csv",
+      "bytes": 7723,
+      "sha256": "d1b1e9546f435a6994e3912d4b24aaeebc50406781c413073767c4580dcfbc5b",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_Quadratic/Paintings/validation_predictions.csv",
+      "source_sha256": "d1b1e9546f435a6994e3912d4b24aaeebc50406781c413073767c4580dcfbc5b",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_Quadratic/pooled/coefficients.csv",
+      "bytes": 205,
+      "sha256": "0c155fc49f05a541eb3aa690d57e3cf0e8bb915807f335371b99c6e79e490efa",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_Quadratic/pooled/coefficients.csv",
+      "source_sha256": "0c155fc49f05a541eb3aa690d57e3cf0e8bb915807f335371b99c6e79e490efa",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_Quadratic/pooled/comparison.csv",
+      "bytes": 555,
+      "sha256": "34ac148c97b17f3f8784551aaee59c649a7b4c148cb9dc287d84079d9bfe688c",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_Quadratic/pooled/comparison.csv",
+      "source_sha256": "34ac148c97b17f3f8784551aaee59c649a7b4c148cb9dc287d84079d9bfe688c",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_Quadratic/pooled/training_cv_predictions.csv",
+      "bytes": 57717,
+      "sha256": "fe5a689a3291d6fe68223ecf1444541474b528aef1de7fbc3893fae4289f17ea",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_Quadratic/pooled/training_cv_predictions.csv",
+      "source_sha256": "fe5a689a3291d6fe68223ecf1444541474b528aef1de7fbc3893fae4289f17ea",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_Quadratic/pooled/validation_predictions.csv",
+      "bytes": 15480,
+      "sha256": "e5fd76a6c8655aee34e58890ea7ec8a10aec84a0aae95d73989591159fec5d9c",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_Quadratic/pooled/validation_predictions.csv",
+      "source_sha256": "e5fd76a6c8655aee34e58890ea7ec8a10aec84a0aae95d73989591159fec5d9c",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_Quadratic/Quotes/coefficients.csv",
+      "bytes": 177,
+      "sha256": "b5d65700ce21ae213416468d2c0cc16af90b42303ba1dce3c5b939182efce23d",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_Quadratic/Quotes/coefficients.csv",
+      "source_sha256": "b5d65700ce21ae213416468d2c0cc16af90b42303ba1dce3c5b939182efce23d",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_Quadratic/Quotes/comparison.csv",
+      "bytes": 219,
+      "sha256": "d8196bbeb1938901894b6de8ee30879365651e9b523f9d5cec15514999785626",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_Quadratic/Quotes/comparison.csv",
+      "source_sha256": "d8196bbeb1938901894b6de8ee30879365651e9b523f9d5cec15514999785626",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_Quadratic/Quotes/training_cv_predictions.csv",
+      "bytes": 28812,
+      "sha256": "c0688204e371ca259f53f5399718092db354b0254376f09edd48c6ff57173ace",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_Quadratic/Quotes/training_cv_predictions.csv",
+      "source_sha256": "c0688204e371ca259f53f5399718092db354b0254376f09edd48c6ff57173ace",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_Quadratic/Quotes/validation_predictions.csv",
+      "bytes": 7886,
+      "sha256": "130abab33512dd3e735548e2331d25e5e850eef26fa53543f4179d6c311e35ce",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_Quadratic/Quotes/validation_predictions.csv",
+      "source_sha256": "130abab33512dd3e735548e2331d25e5e850eef26fa53543f4179d6c311e35ce",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_Quadratic/verification.json",
+      "bytes": 941,
+      "sha256": "e6b6953ca026f03b70df2d925b70ff2cabd69732fbf9fc538d3f654501876bcb",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_Quadratic/verification.json",
+      "source_sha256": "e6b6953ca026f03b70df2d925b70ff2cabd69732fbf9fc538d3f654501876bcb",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/task1_reporting.py",
+      "bytes": 1312,
+      "sha256": "cc55e56626e6362b4fac726fffbb21de233b119c6c94825aca6e568d2819553b",
+      "source": "output/BCAI_Task1-4_Final/task1/task1_reporting.py",
+      "source_sha256": "cc55e56626e6362b4fac726fffbb21de233b119c6c94825aca6e568d2819553b",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/Task1_vs_Task2_Task3.csv",
+      "bytes": 9775,
+      "sha256": "5d7134ec719fff9341d738aafe4dd7062f3f30a8c2c478db1a9bc8d763d6cf7f",
+      "source": "output/BCAI_Task1-4_Final/task1/Task1_vs_Task2_Task3.csv",
+      "source_sha256": "5d7134ec719fff9341d738aafe4dd7062f3f30a8c2c478db1a9bc8d763d6cf7f",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task1/verified_metrics.csv",
+      "bytes": 1525,
+      "sha256": "847c1270ee33127ac9c90c42635234c0312045dbe80228aa7ce625d36c62bd5c",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "model_prediction/task2/cv_fold_metrics.csv",
+      "bytes": 10336,
+      "sha256": "fb861b77fea3420ce1674d5ba2758d574c19b707f5439896af690e6f246b24dd",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "model_prediction/task2/model_data.py",
+      "bytes": 218,
+      "sha256": "061e7a5a038e018b1ba2933fcdec14dee038f55a50153fb4ef2e7815bd048d8c",
+      "source": "output/BCAI_Task1-4_Final/task2/model_data.py",
+      "source_sha256": "29a9df00bd7cc7d863522fb9468648bf9c9e20b071cbc437d6b20a0a4ad3fc9f",
+      "unchanged_from_source": false
+    },
+    {
+      "file": "model_prediction/task2/model_reporting.py",
+      "bytes": 2274,
+      "sha256": "f0217990c66748476238d15e9545a8442b9fc31a8b8cb6497da1bf1853e926de",
+      "source": "output/BCAI_Task1-4_Final/task2/model_reporting.py",
+      "source_sha256": "f0217990c66748476238d15e9545a8442b9fc31a8b8cb6497da1bf1853e926de",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Paintings_SB_prediction/coefficients.csv",
+      "bytes": 328,
+      "sha256": "020e06a604ba7f0d9d34a9c9e3968e8f8a374a238f57ce2282c4e3282a466018",
+      "source": "output/BCAI_Task1-4_Final/task2/Paintings_SB_prediction/coefficients.csv",
+      "source_sha256": "020e06a604ba7f0d9d34a9c9e3968e8f8a374a238f57ce2282c4e3282a466018",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Paintings_SB_prediction/comparison.csv",
+      "bytes": 450,
+      "sha256": "18923e088da4cdd44c9ec4b076e3a3c744f66087a9b6a7d08c2ebfe098bd392d",
+      "source": "output/BCAI_Task1-4_Final/task2/Paintings_SB_prediction/comparison.csv",
+      "source_sha256": "18923e088da4cdd44c9ec4b076e3a3c744f66087a9b6a7d08c2ebfe098bd392d",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Paintings_SB_prediction/fit_quadratic.py",
+      "bytes": 3043,
+      "sha256": "69e54e3405ae6a60ce1ce9780c20d6738bde9e5a258d0ed61db4f2a8a3ea6662",
+      "source": "output/BCAI_Task1-4_Final/task2/Paintings_SB_prediction/fit_quadratic.py",
+      "source_sha256": "69e54e3405ae6a60ce1ce9780c20d6738bde9e5a258d0ed61db4f2a8a3ea6662",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Paintings_SB_prediction/fit_sb.py",
+      "bytes": 172,
+      "sha256": "a469e92482c7fc1ad3063af1eccad0f76292cca2dfa73ca1c6dd1c14c75c4abd",
+      "source": "output/BCAI_Task1-4_Final/task2/Paintings_SB_prediction/fit_sb.py",
+      "source_sha256": "a469e92482c7fc1ad3063af1eccad0f76292cca2dfa73ca1c6dd1c14c75c4abd",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Paintings_SB_prediction/performance/Paintings/coefficients.csv",
+      "bytes": 231,
+      "sha256": "bc5020395f262fccfc66766dc886fb0a645152ac8b9fff9806242c134329b0ee",
+      "source": "output/BCAI_Task1-4_Final/task2/Paintings_SB_prediction/performance/Paintings/coefficients.csv",
+      "source_sha256": "bc5020395f262fccfc66766dc886fb0a645152ac8b9fff9806242c134329b0ee",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Paintings_SB_prediction/performance/Paintings/comparison.csv",
+      "bytes": 270,
+      "sha256": "6e95a8c77f4aa25b09e019cb78df7c345cd8b40ca5a6901d25dc1b9b8c8a26d6",
+      "source": "output/BCAI_Task1-4_Final/task2/Paintings_SB_prediction/performance/Paintings/comparison.csv",
+      "source_sha256": "6e95a8c77f4aa25b09e019cb78df7c345cd8b40ca5a6901d25dc1b9b8c8a26d6",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Paintings_SB_prediction/performance/Paintings/training_cv.csv",
+      "bytes": 108,
+      "sha256": "df6f4909e0bf73000b3be1d5fa52e906c56ea11404dff4e2a16db73da9cfe417",
+      "source": "output/BCAI_Task1-4_Final/task2/Paintings_SB_prediction/performance/Paintings/training_cv.csv",
+      "source_sha256": "df6f4909e0bf73000b3be1d5fa52e906c56ea11404dff4e2a16db73da9cfe417",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Paintings_SB_prediction/performance/Paintings/training_cv_predictions.csv",
+      "bytes": 25151,
+      "sha256": "a7a2a42551839e3dec084750047048c8d82021031a99f118cff3b3f2fde040b4",
+      "source": "output/BCAI_Task1-4_Final/task2/Paintings_SB_prediction/performance/Paintings/training_cv_predictions.csv",
+      "source_sha256": "a7a2a42551839e3dec084750047048c8d82021031a99f118cff3b3f2fde040b4",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Paintings_SB_prediction/performance/Paintings/validation_predictions.csv",
+      "bytes": 7397,
+      "sha256": "ae1a0fe278aafea5276dfcca22d9993d683165d3d2cdd48e67e1091d52ea6d3f",
+      "source": "output/BCAI_Task1-4_Final/task2/Paintings_SB_prediction/performance/Paintings/validation_predictions.csv",
+      "source_sha256": "ae1a0fe278aafea5276dfcca22d9993d683165d3d2cdd48e67e1091d52ea6d3f",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Paintings_SB_prediction/performance/pooled/coefficients.csv",
+      "bytes": 254,
+      "sha256": "0308dab93d874fa7b85ee71799577608d3c7d913d6b568ac4a7d5e110db9e7b9",
+      "source": "output/BCAI_Task1-4_Final/task2/Paintings_SB_prediction/performance/pooled/coefficients.csv",
+      "source_sha256": "0308dab93d874fa7b85ee71799577608d3c7d913d6b568ac4a7d5e110db9e7b9",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Paintings_SB_prediction/performance/pooled/comparison.csv",
+      "bytes": 679,
+      "sha256": "5ea202d71454252f2e5c71bb66da223eb8bb9075278066ef123530fdffc0bc20",
+      "source": "output/BCAI_Task1-4_Final/task2/Paintings_SB_prediction/performance/pooled/comparison.csv",
+      "source_sha256": "5ea202d71454252f2e5c71bb66da223eb8bb9075278066ef123530fdffc0bc20",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Paintings_SB_prediction/performance/pooled/training_cv.csv",
+      "bytes": 107,
+      "sha256": "e014b0197b489604e1ac2baea3357204ada40d87b3ca2263283bb28476bcb3be",
+      "source": "output/BCAI_Task1-4_Final/task2/Paintings_SB_prediction/performance/pooled/training_cv.csv",
+      "source_sha256": "e014b0197b489604e1ac2baea3357204ada40d87b3ca2263283bb28476bcb3be",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Paintings_SB_prediction/performance/pooled/training_cv_predictions.csv",
+      "bytes": 55167,
+      "sha256": "1d3d3aebfdd39ffc46ab15d0459f99c99d2c7143acf83d9263fffd07724cfe1f",
+      "source": "output/BCAI_Task1-4_Final/task2/Paintings_SB_prediction/performance/pooled/training_cv_predictions.csv",
+      "source_sha256": "1d3d3aebfdd39ffc46ab15d0459f99c99d2c7143acf83d9263fffd07724cfe1f",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Paintings_SB_prediction/performance/pooled/validation_predictions.csv",
+      "bytes": 14924,
+      "sha256": "7cee6d3ee72ab5c150fd751ce0d68444b0759c91e40a8ea224a78490df60adff",
+      "source": "output/BCAI_Task1-4_Final/task2/Paintings_SB_prediction/performance/pooled/validation_predictions.csv",
+      "source_sha256": "7cee6d3ee72ab5c150fd751ce0d68444b0759c91e40a8ea224a78490df60adff",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Paintings_SB_prediction/performance/Quotes/coefficients.csv",
+      "bytes": 225,
+      "sha256": "66e4d3b032ba4ab94a565018b6f0f33d8103992f3f96b237dfb14e75cff1c0c6",
+      "source": "output/BCAI_Task1-4_Final/task2/Paintings_SB_prediction/performance/Quotes/coefficients.csv",
+      "source_sha256": "66e4d3b032ba4ab94a565018b6f0f33d8103992f3f96b237dfb14e75cff1c0c6",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Paintings_SB_prediction/performance/Quotes/comparison.csv",
+      "bytes": 269,
+      "sha256": "398d6072855f866c7530a187828d2ee5fff6136ebe5043585399c312da8e0b4e",
+      "source": "output/BCAI_Task1-4_Final/task2/Paintings_SB_prediction/performance/Quotes/comparison.csv",
+      "source_sha256": "398d6072855f866c7530a187828d2ee5fff6136ebe5043585399c312da8e0b4e",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Paintings_SB_prediction/performance/Quotes/training_cv.csv",
+      "bytes": 110,
+      "sha256": "ea7c48b5aeb3f28401fc47ffcf3eae75a340b47fc1d803a36d318e131f383a11",
+      "source": "output/BCAI_Task1-4_Final/task2/Paintings_SB_prediction/performance/Quotes/training_cv.csv",
+      "source_sha256": "ea7c48b5aeb3f28401fc47ffcf3eae75a340b47fc1d803a36d318e131f383a11",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Paintings_SB_prediction/performance/Quotes/training_cv_predictions.csv",
+      "bytes": 30201,
+      "sha256": "ecbe5eda52ff5e7bfdebbac98e6592904f3f6469ec5b7afd8fbc087321d32acb",
+      "source": "output/BCAI_Task1-4_Final/task2/Paintings_SB_prediction/performance/Quotes/training_cv_predictions.csv",
+      "source_sha256": "ecbe5eda52ff5e7bfdebbac98e6592904f3f6469ec5b7afd8fbc087321d32acb",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Paintings_SB_prediction/performance/Quotes/validation_predictions.csv",
+      "bytes": 7699,
+      "sha256": "1e2e297bdbeb7f40e3dee48cef959432f070cbf97af562c5f59a9ef3eba813c7",
+      "source": "output/BCAI_Task1-4_Final/task2/Paintings_SB_prediction/performance/Quotes/validation_predictions.csv",
+      "source_sha256": "1e2e297bdbeb7f40e3dee48cef959432f070cbf97af562c5f59a9ef3eba813c7",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Paintings_SB_prediction/training_cv.csv",
+      "bytes": 226,
+      "sha256": "c8fe7ad3de0e554712e84734eb41765cde5d8a0949ac34092890e513f603e404",
+      "source": "output/BCAI_Task1-4_Final/task2/Paintings_SB_prediction/training_cv.csv",
+      "source_sha256": "c8fe7ad3de0e554712e84734eb41765cde5d8a0949ac34092890e513f603e404",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Paintings_SB_prediction/training_cv_predictions.csv",
+      "bytes": 27150,
+      "sha256": "9c312b2d9b0639ad0abf7e191649c69a35e684be8515ec3b22be65fd9a9e61ea",
+      "source": "output/BCAI_Task1-4_Final/task2/Paintings_SB_prediction/training_cv_predictions.csv",
+      "source_sha256": "9c312b2d9b0639ad0abf7e191649c69a35e684be8515ec3b22be65fd9a9e61ea",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Paintings_SB_prediction/validation_predictions.csv",
+      "bytes": 7995,
+      "sha256": "1a076b091a01f923385fc608dea112b4b5d53620338a9ca415ddf19bfaff9290",
+      "source": "output/BCAI_Task1-4_Final/task2/Paintings_SB_prediction/validation_predictions.csv",
+      "source_sha256": "1a076b091a01f923385fc608dea112b4b5d53620338a9ca415ddf19bfaff9290",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/participant_train_validation_split.json",
+      "bytes": 2400,
+      "sha256": "1db1df41017dd48910f8c874d4ea16107b2a20440f5fa49b4a61c3f1424863de",
+      "source": "output/BCAI_Task1-4_Final/task2/participant_train_validation_split.json",
+      "source_sha256": "1db1df41017dd48910f8c874d4ea16107b2a20440f5fa49b4a61c3f1424863de",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/README.md",
+      "bytes": 729,
+      "sha256": "216778f0feb0ec24daa90df4ad9d7e038d9f56095600b0685943337e2b4b3791",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "model_prediction/task2/Task2_10fold_summary.csv",
+      "bytes": 1692,
+      "sha256": "a0b33e8e710bd342b9ab90e71f599c7689ddd87a9e3dc8e1f30ae2030e74a589",
+      "source": "output/BCAI_Task1-4_Final/task2/Task2_10fold_summary.csv",
+      "source_sha256": "a0b33e8e710bd342b9ab90e71f599c7689ddd87a9e3dc8e1f30ae2030e74a589",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/task2_cv.py",
+      "bytes": 216,
+      "sha256": "b648f2ee48a51e85865eb7877c6ab1ea7a34bedfe34264b506b16964c2b67c59",
+      "source": "output/BCAI_Task1-4_Final/task2/task2_cv.py",
+      "source_sha256": "5c0cba3f203d226b51a6d5d80568919fe06d13500ea8a6ea87f79a6c70c79332",
+      "unchanged_from_source": false
+    },
+    {
+      "file": "model_prediction/task2/Task2_MLP_pooled_10fold/comparison.csv",
+      "bytes": 651,
+      "sha256": "abbd3f61140abfce3e4e2b110ef0c8ea521c75af5c765d15dddb6b444de66d16",
+      "source": "output/BCAI_Task1-4_Final/task2/Task2_MLP_pooled_10fold/comparison.csv",
+      "source_sha256": "abbd3f61140abfce3e4e2b110ef0c8ea521c75af5c765d15dddb6b444de66d16",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Task2_MLP_pooled_10fold/fit_mlp.py",
+      "bytes": 2691,
+      "sha256": "dc85a529862eb0dd7f562ce31ae51774bca4d230adf7fab8038145055b5cf203",
+      "source": "output/BCAI_Task1-4_Final/task2/Task2_MLP_pooled_10fold/fit_mlp.py",
+      "source_sha256": "dc85a529862eb0dd7f562ce31ae51774bca4d230adf7fab8038145055b5cf203",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Task2_MLP_pooled_10fold/grouped_10fold_predictions.csv",
+      "bytes": 56705,
+      "sha256": "fa24a32e189f448273194ad0f82ccbc13a7df39a6a787ca73773bced0098c916",
+      "source": "output/BCAI_Task1-4_Final/task2/Task2_MLP_pooled_10fold/grouped_10fold_predictions.csv",
+      "source_sha256": "fa24a32e189f448273194ad0f82ccbc13a7df39a6a787ca73773bced0098c916",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Task2_MLP_pooled_10fold/models.json",
+      "bytes": 2072,
+      "sha256": "9c871cfcdb88834d93066d13e982cd9dbaeeb2778a9561c6a8246ffc6cf80860",
+      "source": "output/BCAI_Task1-4_Final/task2/Task2_MLP_pooled_10fold/models.json",
+      "source_sha256": "9c871cfcdb88834d93066d13e982cd9dbaeeb2778a9561c6a8246ffc6cf80860",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Task2_MLP_pooled_10fold/Paintings/comparison.csv",
+      "bytes": 248,
+      "sha256": "920764871ebe17f3f6b9f7e7bbde0968c493bbde83aa233440a9e913e927b8c5",
+      "source": "output/BCAI_Task1-4_Final/task2/Task2_MLP_pooled_10fold/Paintings/comparison.csv",
+      "source_sha256": "920764871ebe17f3f6b9f7e7bbde0968c493bbde83aa233440a9e913e927b8c5",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Task2_MLP_pooled_10fold/Paintings/grouped_10fold_predictions.csv",
+      "bytes": 25799,
+      "sha256": "af3d26f6a900007cb6871b21b09d9b193e6159f6cb0c6bb5afea355e07750c25",
+      "source": "output/BCAI_Task1-4_Final/task2/Task2_MLP_pooled_10fold/Paintings/grouped_10fold_predictions.csv",
+      "source_sha256": "af3d26f6a900007cb6871b21b09d9b193e6159f6cb0c6bb5afea355e07750c25",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Task2_MLP_pooled_10fold/Paintings/models.json",
+      "bytes": 1856,
+      "sha256": "91f2759b005f9c17853021d13f85b304a290017b16affb55d7cda5d7304f38bc",
+      "source": "output/BCAI_Task1-4_Final/task2/Task2_MLP_pooled_10fold/Paintings/models.json",
+      "source_sha256": "91f2759b005f9c17853021d13f85b304a290017b16affb55d7cda5d7304f38bc",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Task2_MLP_pooled_10fold/Paintings/validation_predictions.csv",
+      "bytes": 7593,
+      "sha256": "347352069af1f5a972737c74b677906f1d4c493eb9efa7e1f69fc89d6db4dcce",
+      "source": "output/BCAI_Task1-4_Final/task2/Task2_MLP_pooled_10fold/Paintings/validation_predictions.csv",
+      "source_sha256": "347352069af1f5a972737c74b677906f1d4c493eb9efa7e1f69fc89d6db4dcce",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Task2_MLP_pooled_10fold/Quotes/comparison.csv",
+      "bytes": 245,
+      "sha256": "45f66f1b0343eb6b912262cfa13abd7ab0da7c165d3b037a6dd28656c8cb016b",
+      "source": "output/BCAI_Task1-4_Final/task2/Task2_MLP_pooled_10fold/Quotes/comparison.csv",
+      "source_sha256": "45f66f1b0343eb6b912262cfa13abd7ab0da7c165d3b037a6dd28656c8cb016b",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Task2_MLP_pooled_10fold/Quotes/grouped_10fold_predictions.csv",
+      "bytes": 31056,
+      "sha256": "1f7526296ed3d593066f7ce0988b9d7b06f0f247e907307931631f912f0d6b5e",
+      "source": "output/BCAI_Task1-4_Final/task2/Task2_MLP_pooled_10fold/Quotes/grouped_10fold_predictions.csv",
+      "source_sha256": "1f7526296ed3d593066f7ce0988b9d7b06f0f247e907307931631f912f0d6b5e",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Task2_MLP_pooled_10fold/Quotes/models.json",
+      "bytes": 1875,
+      "sha256": "dafc8040adecacf7350c43902ccf1258ba8ea16681deed9a87e07f2e2b3934d9",
+      "source": "output/BCAI_Task1-4_Final/task2/Task2_MLP_pooled_10fold/Quotes/models.json",
+      "source_sha256": "dafc8040adecacf7350c43902ccf1258ba8ea16681deed9a87e07f2e2b3934d9",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Task2_MLP_pooled_10fold/Quotes/validation_predictions.csv",
+      "bytes": 7927,
+      "sha256": "8acc7eba9a0c517cafc94d4d1dadc4ebc8541d7617962378e4c1700c2dee8cfc",
+      "source": "output/BCAI_Task1-4_Final/task2/Task2_MLP_pooled_10fold/Quotes/validation_predictions.csv",
+      "source_sha256": "8acc7eba9a0c517cafc94d4d1dadc4ebc8541d7617962378e4c1700c2dee8cfc",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Task2_MLP_pooled_10fold/validation_predictions.csv",
+      "bytes": 15384,
+      "sha256": "450249e196d6b815fae7f42386ee854323c3535a43ca75a148495be52a3e46b6",
+      "source": "output/BCAI_Task1-4_Final/task2/Task2_MLP_pooled_10fold/validation_predictions.csv",
+      "source_sha256": "450249e196d6b815fae7f42386ee854323c3535a43ca75a148495be52a3e46b6",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Task2_Performance_Results_EN.xlsx",
+      "bytes": 4674,
+      "sha256": "42a54679a1002db0cb13e462bb7bc5e172aa68c1583fdd6c95a5b8cece8aea26",
+      "source": "output/BCAI_Task1-4_Final/task2/Task2_Performance_Results_EN.xlsx",
+      "source_sha256": "42a54679a1002db0cb13e462bb7bc5e172aa68c1583fdd6c95a5b8cece8aea26",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Task2_PLSR/coefficients.csv",
+      "bytes": 373,
+      "sha256": "30faf9a094595aae35b49fdaa5107e36b6758855fcb4ce1118271a3c79fe4f98",
+      "source": "output/BCAI_Task1-4_Final/task2/Task2_PLSR/coefficients.csv",
+      "source_sha256": "30faf9a094595aae35b49fdaa5107e36b6758855fcb4ce1118271a3c79fe4f98",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Task2_PLSR/comparison.csv",
+      "bytes": 227,
+      "sha256": "4012a14cc529488df2b77d31ff59437b584fd78594fab1d32834e7fde8f74485",
+      "source": "output/BCAI_Task1-4_Final/task2/Task2_PLSR/comparison.csv",
+      "source_sha256": "4012a14cc529488df2b77d31ff59437b584fd78594fab1d32834e7fde8f74485",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Task2_PLSR/fit_plsr.py",
+      "bytes": 4247,
+      "sha256": "f50eafd9a5fb2c220b42e3ed8f5cea6558fa4d63623c0ec1dd7a2db3dbeb2f99",
+      "source": "output/BCAI_Task1-4_Final/task2/Task2_PLSR/fit_plsr.py",
+      "source_sha256": "f50eafd9a5fb2c220b42e3ed8f5cea6558fa4d63623c0ec1dd7a2db3dbeb2f99",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Task2_PLSR/fit_pooled.py",
+      "bytes": 137,
+      "sha256": "02bce5ec864a11c19afab5db423e8baa16231fbeeab387d3002c861311e4c10c",
+      "source": "output/BCAI_Task1-4_Final/task2/Task2_PLSR/fit_pooled.py",
+      "source_sha256": "02bce5ec864a11c19afab5db423e8baa16231fbeeab387d3002c861311e4c10c",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Task2_PLSR/Paintings/coefficients.csv",
+      "bytes": 231,
+      "sha256": "f468b827eca0be4196d0100a29056d833b73dd682b0026891bd5d838612ff155",
+      "source": "output/BCAI_Task1-4_Final/task2/Task2_PLSR/Paintings/coefficients.csv",
+      "source_sha256": "f468b827eca0be4196d0100a29056d833b73dd682b0026891bd5d838612ff155",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Task2_PLSR/Paintings/comparison.csv",
+      "bytes": 252,
+      "sha256": "2b41d06a6e58e69dd5f84bed37b731d71f9f45f258758dcec5e5a8471d1fc7e2",
+      "source": "output/BCAI_Task1-4_Final/task2/Task2_PLSR/Paintings/comparison.csv",
+      "source_sha256": "2b41d06a6e58e69dd5f84bed37b731d71f9f45f258758dcec5e5a8471d1fc7e2",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Task2_PLSR/Paintings/component_selection.csv",
+      "bytes": 361,
+      "sha256": "0631318470edb979fd462ee530df3e9e5145bcd274c6128be3f615d2d7d11fc6",
+      "source": "output/BCAI_Task1-4_Final/task2/Task2_PLSR/Paintings/component_selection.csv",
+      "source_sha256": "0631318470edb979fd462ee530df3e9e5145bcd274c6128be3f615d2d7d11fc6",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Task2_PLSR/Paintings/training_cv_predictions.csv",
+      "bytes": 24160,
+      "sha256": "3f2a9f081a7093ffbbdcb05394c1655e475909ff56fac5c5ece224f9228b4895",
+      "source": "output/BCAI_Task1-4_Final/task2/Task2_PLSR/Paintings/training_cv_predictions.csv",
+      "source_sha256": "3f2a9f081a7093ffbbdcb05394c1655e475909ff56fac5c5ece224f9228b4895",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Task2_PLSR/Paintings/validation_predictions.csv",
+      "bytes": 7079,
+      "sha256": "de75441216f4150f969c3ad3e6c77870c497090bd5074b1ddaef9eec48777330",
+      "source": "output/BCAI_Task1-4_Final/task2/Task2_PLSR/Paintings/validation_predictions.csv",
+      "source_sha256": "de75441216f4150f969c3ad3e6c77870c497090bd5074b1ddaef9eec48777330",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Task2_PLSR/Paintings_validation_predictions.csv",
+      "bytes": 3338,
+      "sha256": "2d5923f131eea0af1973564543f1da67721db8c865a34996503dacb887b22401",
+      "source": "output/BCAI_Task1-4_Final/task2/Task2_PLSR/Paintings_validation_predictions.csv",
+      "source_sha256": "2d5923f131eea0af1973564543f1da67721db8c865a34996503dacb887b22401",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Task2_PLSR/pooled_10fold/coefficients.csv",
+      "bytes": 253,
+      "sha256": "2955f4a265b214fabdcff84186d19b892bd77870c318293f5ae36ee9431274a7",
+      "source": "output/BCAI_Task1-4_Final/task2/Task2_PLSR/pooled_10fold/coefficients.csv",
+      "source_sha256": "2955f4a265b214fabdcff84186d19b892bd77870c318293f5ae36ee9431274a7",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Task2_PLSR/pooled_10fold/comparison.csv",
+      "bytes": 623,
+      "sha256": "cd83dc3b5605ff91d787afa678ba222fc328b84dfcad1343b09d081a9db5aa41",
+      "source": "output/BCAI_Task1-4_Final/task2/Task2_PLSR/pooled_10fold/comparison.csv",
+      "source_sha256": "cd83dc3b5605ff91d787afa678ba222fc328b84dfcad1343b09d081a9db5aa41",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Task2_PLSR/pooled_10fold/component_selection.csv",
+      "bytes": 426,
+      "sha256": "7ba54a73bf65738fbaff7824450f56748c859975b91059d56d7588a256e24411",
+      "source": "output/BCAI_Task1-4_Final/task2/Task2_PLSR/pooled_10fold/component_selection.csv",
+      "source_sha256": "7ba54a73bf65738fbaff7824450f56748c859975b91059d56d7588a256e24411",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Task2_PLSR/pooled_10fold/training_cv_predictions.csv",
+      "bytes": 52960,
+      "sha256": "aec5499425c9b312902dfa8e25e2ac8f23a879b1d10400eeffde2df49e13d628",
+      "source": "output/BCAI_Task1-4_Final/task2/Task2_PLSR/pooled_10fold/training_cv_predictions.csv",
+      "source_sha256": "aec5499425c9b312902dfa8e25e2ac8f23a879b1d10400eeffde2df49e13d628",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Task2_PLSR/pooled_10fold/validation_predictions.csv",
+      "bytes": 14297,
+      "sha256": "8b586d314c72ab4acc4187e2e7c2b85d0f9295656039e77b9ef7d264f5b75290",
+      "source": "output/BCAI_Task1-4_Final/task2/Task2_PLSR/pooled_10fold/validation_predictions.csv",
+      "source_sha256": "8b586d314c72ab4acc4187e2e7c2b85d0f9295656039e77b9ef7d264f5b75290",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Task2_PLSR/Quotes/coefficients.csv",
+      "bytes": 228,
+      "sha256": "9e8fc2a0d08aec55b875784d2b2d95378aeb6ee555fb493aa08deee87391439a",
+      "source": "output/BCAI_Task1-4_Final/task2/Task2_PLSR/Quotes/coefficients.csv",
+      "source_sha256": "9e8fc2a0d08aec55b875784d2b2d95378aeb6ee555fb493aa08deee87391439a",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Task2_PLSR/Quotes/comparison.csv",
+      "bytes": 249,
+      "sha256": "c4edccf212f33d458c9e614ccfa83d1df34ccb94ac547750c9c0bd9aa9257679",
+      "source": "output/BCAI_Task1-4_Final/task2/Task2_PLSR/Quotes/comparison.csv",
+      "source_sha256": "c4edccf212f33d458c9e614ccfa83d1df34ccb94ac547750c9c0bd9aa9257679",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Task2_PLSR/Quotes/component_selection.csv",
+      "bytes": 368,
+      "sha256": "d69d28758a9f985aec10218b988ae957c8bdc11b7d5ab1053f8d7dc2512c4b91",
+      "source": "output/BCAI_Task1-4_Final/task2/Task2_PLSR/Quotes/component_selection.csv",
+      "source_sha256": "d69d28758a9f985aec10218b988ae957c8bdc11b7d5ab1053f8d7dc2512c4b91",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Task2_PLSR/Quotes/training_cv_predictions.csv",
+      "bytes": 28938,
+      "sha256": "51394a120157c1cfd6e9f4f8ba4f63b7cac9f66721e92f9a041fe4f8ca8098df",
+      "source": "output/BCAI_Task1-4_Final/task2/Task2_PLSR/Quotes/training_cv_predictions.csv",
+      "source_sha256": "51394a120157c1cfd6e9f4f8ba4f63b7cac9f66721e92f9a041fe4f8ca8098df",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Task2_PLSR/Quotes/validation_predictions.csv",
+      "bytes": 7361,
+      "sha256": "5e402ace8f632d2e833ffe06d646fa251dbb61d0a98637a09989738da7d2c622",
+      "source": "output/BCAI_Task1-4_Final/task2/Task2_PLSR/Quotes/validation_predictions.csv",
+      "source_sha256": "5e402ace8f632d2e833ffe06d646fa251dbb61d0a98637a09989738da7d2c622",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Task2_PLSR/Quotes_validation_predictions.csv",
+      "bytes": 3677,
+      "sha256": "8ec11ffd287a34ba8dfc76b64b0068a0d850e656d33ffb9fb70c9c5e5e2d69fd",
+      "source": "output/BCAI_Task1-4_Final/task2/Task2_PLSR/Quotes_validation_predictions.csv",
+      "source_sha256": "8ec11ffd287a34ba8dfc76b64b0068a0d850e656d33ffb9fb70c9c5e5e2d69fd",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/Task2_PLSR/training_cv.csv",
+      "bytes": 786,
+      "sha256": "73ef4ed8763cb7d8425154720264f04b4c0b1da49c8d81593ffaa797f858730d",
+      "source": "output/BCAI_Task1-4_Final/task2/Task2_PLSR/training_cv.csv",
+      "source_sha256": "73ef4ed8763cb7d8425154720264f04b4c0b1da49c8d81593ffaa797f858730d",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task2/verified_metrics.csv",
+      "bytes": 2669,
+      "sha256": "8a11897b3118b3ed0c973d44931496bba0e25b7d7843b69c3345a93d999a9460",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "model_prediction/task3/cv_fold_metrics.csv",
+      "bytes": 2849,
+      "sha256": "4817626d981f0217b2867919e0e5c774b1cb2e98ce02e3a90a487aab03b0353d",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "model_prediction/task3/README.md",
+      "bytes": 632,
+      "sha256": "71ecc799491920624691dade67711d297bf6ac4adff66ab4317c9f42bffb0616",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "model_prediction/task3/Task3_10fold_summary.csv",
+      "bytes": 624,
+      "sha256": "67791d1213ea6ff345562c67f320926c11f5728d8803d8093c57e279b8fdf31f",
+      "source": "output/BCAI_Task1-4_Final/task3/Task3_10fold_summary.csv",
+      "source_sha256": "67791d1213ea6ff345562c67f320926c11f5728d8803d8093c57e279b8fdf31f",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task3/task3_cv.py",
+      "bytes": 216,
+      "sha256": "475678a6abc3bf1adb10e91995063460608a02460fc5a4f56a02ecd2e2d4e78f",
+      "source": "output/BCAI_Task1-4_Final/task3/task3_cv.py",
+      "source_sha256": "314da58d4529a6aca0f55e532f1b8a42557f04d673d00549765b868d01502e2e",
+      "unchanged_from_source": false
+    },
+    {
+      "file": "model_prediction/task3/Task3_PLSR/coefficients.csv",
+      "bytes": 527,
+      "sha256": "07119c7249633ec2b809647a845edb1cb435ba076b148b8040d35966cb17d552",
+      "source": "output/BCAI_Task1-4_Final/task3/Task3_PLSR/coefficients.csv",
+      "source_sha256": "07119c7249633ec2b809647a845edb1cb435ba076b148b8040d35966cb17d552",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task3/Task3_PLSR/comparison.csv",
+      "bytes": 318,
+      "sha256": "06d1c34a397b664508947ed9768d7ff94fcf25d3b282816011914630ad96d9a0",
+      "source": "output/BCAI_Task1-4_Final/task3/Task3_PLSR/comparison.csv",
+      "source_sha256": "06d1c34a397b664508947ed9768d7ff94fcf25d3b282816011914630ad96d9a0",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task3/Task3_PLSR/excluded_cycles.csv",
+      "bytes": 5561,
+      "sha256": "309139056a75e153ea232888b5f384c92546597dc8b445125d4fc87f3ca210fc",
+      "source": "output/BCAI_Task1-4_Final/task3/Task3_PLSR/excluded_cycles.csv",
+      "source_sha256": "309139056a75e153ea232888b5f384c92546597dc8b445125d4fc87f3ca210fc",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task3/Task3_PLSR/fit_plsr.py",
+      "bytes": 4198,
+      "sha256": "be0a61fe85b3516e993ec705713216f3358f71ee6e8b2199a5bd921cc9ad2425",
+      "source": "output/BCAI_Task1-4_Final/task3/Task3_PLSR/fit_plsr.py",
+      "source_sha256": "be0a61fe85b3516e993ec705713216f3358f71ee6e8b2199a5bd921cc9ad2425",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task3/Task3_PLSR/Paintings/coefficients.csv",
+      "bytes": 229,
+      "sha256": "172d88018bb67b98499c11e7f9e96ffe0f79243c4ccd437f96853b3e7cc529e7",
+      "source": "output/BCAI_Task1-4_Final/task3/Task3_PLSR/Paintings/coefficients.csv",
+      "source_sha256": "172d88018bb67b98499c11e7f9e96ffe0f79243c4ccd437f96853b3e7cc529e7",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task3/Task3_PLSR/Paintings/comparison.csv",
+      "bytes": 252,
+      "sha256": "490885b6ea35c83b514e2f74f4256adf0f13c8a89a790baa10b69ffc001e9534",
+      "source": "output/BCAI_Task1-4_Final/task3/Task3_PLSR/Paintings/comparison.csv",
+      "source_sha256": "490885b6ea35c83b514e2f74f4256adf0f13c8a89a790baa10b69ffc001e9534",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task3/Task3_PLSR/Paintings/component_selection.csv",
+      "bytes": 360,
+      "sha256": "fb86577decb1c38a94c1cf4ab49165f7fbef07802e34752e60486c7756b8de24",
+      "source": "output/BCAI_Task1-4_Final/task3/Task3_PLSR/Paintings/component_selection.csv",
+      "source_sha256": "fb86577decb1c38a94c1cf4ab49165f7fbef07802e34752e60486c7756b8de24",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task3/Task3_PLSR/Paintings/training_cv_predictions.csv",
+      "bytes": 35334,
+      "sha256": "6beaa6e8e51125e6c6873c98d8995d1dc20dc8ece1cd34fdbfecd06fc8a1ef11",
+      "source": "output/BCAI_Task1-4_Final/task3/Task3_PLSR/Paintings/training_cv_predictions.csv",
+      "source_sha256": "6beaa6e8e51125e6c6873c98d8995d1dc20dc8ece1cd34fdbfecd06fc8a1ef11",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task3/Task3_PLSR/Paintings/validation_predictions.csv",
+      "bytes": 9453,
+      "sha256": "c754587402630d59622fa3efde2507fbb35f7f9f0c4d04fe543e37fc2dc4c840",
+      "source": "output/BCAI_Task1-4_Final/task3/Task3_PLSR/Paintings/validation_predictions.csv",
+      "source_sha256": "c754587402630d59622fa3efde2507fbb35f7f9f0c4d04fe543e37fc2dc4c840",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task3/Task3_PLSR/Paintings_validation_predictions.csv",
+      "bytes": 3740,
+      "sha256": "6dd33ccf702060f296eb1160c7a7a1fbba18fd0c27b686cb1c21b6cbbcec0191",
+      "source": "output/BCAI_Task1-4_Final/task3/Task3_PLSR/Paintings_validation_predictions.csv",
+      "source_sha256": "6dd33ccf702060f296eb1160c7a7a1fbba18fd0c27b686cb1c21b6cbbcec0191",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task3/Task3_PLSR/pooled_10fold/coefficients.csv",
+      "bytes": 253,
+      "sha256": "947bf862ed7c31dd22394044839b1dad2f071a727d983b1714b0a76570f296dd",
+      "source": "output/BCAI_Task1-4_Final/task3/Task3_PLSR/pooled_10fold/coefficients.csv",
+      "source_sha256": "947bf862ed7c31dd22394044839b1dad2f071a727d983b1714b0a76570f296dd",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task3/Task3_PLSR/pooled_10fold/comparison.csv",
+      "bytes": 627,
+      "sha256": "251ddca71623a82e414f029ea635fffbd2bbbbdd51b3831c33c39cc1ad8e3bd8",
+      "source": "output/BCAI_Task1-4_Final/task3/Task3_PLSR/pooled_10fold/comparison.csv",
+      "source_sha256": "251ddca71623a82e414f029ea635fffbd2bbbbdd51b3831c33c39cc1ad8e3bd8",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task3/Task3_PLSR/pooled_10fold/component_selection.csv",
+      "bytes": 428,
+      "sha256": "9480c3fae5c45f9b1faa68925084d9da440be05d5faa56f4f2954caa228ca2dc",
+      "source": "output/BCAI_Task1-4_Final/task3/Task3_PLSR/pooled_10fold/component_selection.csv",
+      "source_sha256": "9480c3fae5c45f9b1faa68925084d9da440be05d5faa56f4f2954caa228ca2dc",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task3/Task3_PLSR/pooled_10fold/training_cv_predictions.csv",
+      "bytes": 74298,
+      "sha256": "bcb0447a433cf91b306e0488de556f4982419be72090126de4eb2a29b1bd8f15",
+      "source": "output/BCAI_Task1-4_Final/task3/Task3_PLSR/pooled_10fold/training_cv_predictions.csv",
+      "source_sha256": "bcb0447a433cf91b306e0488de556f4982419be72090126de4eb2a29b1bd8f15",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task3/Task3_PLSR/pooled_10fold/validation_predictions.csv",
+      "bytes": 19865,
+      "sha256": "7804405e10f27823fb90afa0f6dad7c9ffcabe416fd45f257bae984d5d4445c5",
+      "source": "output/BCAI_Task1-4_Final/task3/Task3_PLSR/pooled_10fold/validation_predictions.csv",
+      "source_sha256": "7804405e10f27823fb90afa0f6dad7c9ffcabe416fd45f257bae984d5d4445c5",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task3/Task3_PLSR/pooled_validation_predictions.csv",
+      "bytes": 7665,
+      "sha256": "cfd44da4b7d07d3e9cc7dcb63cdcb3cd7c940fb1f9dfa593003886b335e51b98",
+      "source": "output/BCAI_Task1-4_Final/task3/Task3_PLSR/pooled_validation_predictions.csv",
+      "source_sha256": "cfd44da4b7d07d3e9cc7dcb63cdcb3cd7c940fb1f9dfa593003886b335e51b98",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task3/Task3_PLSR/Quotes/coefficients.csv",
+      "bytes": 231,
+      "sha256": "d3367316be234525176c922f1247e7356c70f95aea723212924f8618d4526d5b",
+      "source": "output/BCAI_Task1-4_Final/task3/Task3_PLSR/Quotes/coefficients.csv",
+      "source_sha256": "d3367316be234525176c922f1247e7356c70f95aea723212924f8618d4526d5b",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task3/Task3_PLSR/Quotes/comparison.csv",
+      "bytes": 250,
+      "sha256": "c1103b233c860c654301cf9440771b1dfcefc7cc59d9bc2a24b2cf965b6dae46",
+      "source": "output/BCAI_Task1-4_Final/task3/Task3_PLSR/Quotes/comparison.csv",
+      "source_sha256": "c1103b233c860c654301cf9440771b1dfcefc7cc59d9bc2a24b2cf965b6dae46",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task3/Task3_PLSR/Quotes/component_selection.csv",
+      "bytes": 367,
+      "sha256": "60c2c63f3f9e22f4ff7f71c57f25a50640089b0eb641f9f0051b5ba567738178",
+      "source": "output/BCAI_Task1-4_Final/task3/Task3_PLSR/Quotes/component_selection.csv",
+      "source_sha256": "60c2c63f3f9e22f4ff7f71c57f25a50640089b0eb641f9f0051b5ba567738178",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task3/Task3_PLSR/Quotes/training_cv_predictions.csv",
+      "bytes": 39150,
+      "sha256": "0069c453134292c15b3a12ad8b9ebcbb63b2fee3aee10c3a26574a6132135338",
+      "source": "output/BCAI_Task1-4_Final/task3/Task3_PLSR/Quotes/training_cv_predictions.csv",
+      "source_sha256": "0069c453134292c15b3a12ad8b9ebcbb63b2fee3aee10c3a26574a6132135338",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task3/Task3_PLSR/Quotes/validation_predictions.csv",
+      "bytes": 10566,
+      "sha256": "c10721c9f1d585249c89dfb8813e9232c70ae6f14eeb83d3f63dd297cbee7681",
+      "source": "output/BCAI_Task1-4_Final/task3/Task3_PLSR/Quotes/validation_predictions.csv",
+      "source_sha256": "c10721c9f1d585249c89dfb8813e9232c70ae6f14eeb83d3f63dd297cbee7681",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task3/Task3_PLSR/Quotes_validation_predictions.csv",
+      "bytes": 3990,
+      "sha256": "9f6ad09c0b354cc5f0806d0029e586a94c218ca11c788a843311859ac0fbff08",
+      "source": "output/BCAI_Task1-4_Final/task3/Task3_PLSR/Quotes_validation_predictions.csv",
+      "source_sha256": "9f6ad09c0b354cc5f0806d0029e586a94c218ca11c788a843311859ac0fbff08",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task3/Task3_PLSR/run_manifest.json",
+      "bytes": 2743,
+      "sha256": "95cdf25a004ea10022b4a2e2399bac58c893838267b48c90887ff8558da0a8c3",
+      "source": "output/BCAI_Task1-4_Final/task3/Task3_PLSR/run_manifest.json",
+      "source_sha256": "95cdf25a004ea10022b4a2e2399bac58c893838267b48c90887ff8558da0a8c3",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task3/Task3_PLSR/sample_audit.csv",
+      "bytes": 85998,
+      "sha256": "5e4750920ae29a8682b46078a2f47b3c1b74f21d0ff07c4b7c0eb27aa3e3798b",
+      "source": "output/BCAI_Task1-4_Final/task3/Task3_PLSR/sample_audit.csv",
+      "source_sha256": "5e4750920ae29a8682b46078a2f47b3c1b74f21d0ff07c4b7c0eb27aa3e3798b",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task3/Task3_PLSR/sample_counts.csv",
+      "bytes": 318,
+      "sha256": "9c6838cba600b653f5f9a728121ac2ff1d1962851334a82ab629fb0b05ee45b5",
+      "source": "output/BCAI_Task1-4_Final/task3/Task3_PLSR/sample_counts.csv",
+      "source_sha256": "9c6838cba600b653f5f9a728121ac2ff1d1962851334a82ab629fb0b05ee45b5",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task3/Task3_PLSR/training_cv.csv",
+      "bytes": 1221,
+      "sha256": "a0afa9e98a3dd068c99b401cacdee10f890e4192f7755a2cdb2185945081d8a1",
+      "source": "output/BCAI_Task1-4_Final/task3/Task3_PLSR/training_cv.csv",
+      "source_sha256": "a0afa9e98a3dd068c99b401cacdee10f890e4192f7755a2cdb2185945081d8a1",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task3/verified_metrics.csv",
+      "bytes": 801,
+      "sha256": "26bc52007f9e4fd75dbf13a52d9e7f5c95a309145479ed3a578b180c58c12957",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "model_prediction/task4/cv_fold_metrics.csv",
+      "bytes": 2843,
+      "sha256": "787d3cd204f68ad8b9d8444a4333b5aab08adb452f6665d65483b62501a018c2",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "model_prediction/task4/README.md",
+      "bytes": 736,
+      "sha256": "2cbf9c7650dc8453170034e99c04338ed1dd791dc2fd54f7100cca7dc8d66b4e",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "model_prediction/task4/reference/task2_plsr_baseline_predictions.zip",
+      "bytes": 60341,
+      "sha256": "91c636afaca9e397870e026bef33227c11e2bba00f008882d9ccb0decc881fc8",
+      "source": "output/BCAI_Task1-4_Final/task4/reference/task2_plsr_baseline_predictions.zip",
+      "source_sha256": "91c636afaca9e397870e026bef33227c11e2bba00f008882d9ccb0decc881fc8",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task4/Task4_PLSR/fit_plsr.py",
+      "bytes": 4371,
+      "sha256": "7716d51d7052de37a9380aa4e2242be1409a841ae7a160b2222761ea4cdd3b33",
+      "source": "output/BCAI_Task1-4_Final/task4/Task4_PLSR/fit_plsr.py",
+      "source_sha256": "7716d51d7052de37a9380aa4e2242be1409a841ae7a160b2222761ea4cdd3b33",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task4/Task4_PLSR/Paintings/coefficients.csv",
+      "bytes": 310,
+      "sha256": "0cd9a34997a98673269d60da0b5d62a01bddad0f2580258a4439da9321208530",
+      "source": "output/BCAI_Task1-4_Final/task4/Task4_PLSR/Paintings/coefficients.csv",
+      "source_sha256": "0cd9a34997a98673269d60da0b5d62a01bddad0f2580258a4439da9321208530",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task4/Task4_PLSR/Paintings/comparison.csv",
+      "bytes": 442,
+      "sha256": "255966a85560f761873f7547cb9fda2a4484cc85edbc6921979dd705e7be6d67",
+      "source": "output/BCAI_Task1-4_Final/task4/Task4_PLSR/Paintings/comparison.csv",
+      "source_sha256": "255966a85560f761873f7547cb9fda2a4484cc85edbc6921979dd705e7be6d67",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task4/Task4_PLSR/Paintings/component_selection.csv",
+      "bytes": 536,
+      "sha256": "def800d5bae2ca17f2dd424f0ad951b102464f768a3b3a5e0ec8310f6ef376a2",
+      "source": "output/BCAI_Task1-4_Final/task4/Task4_PLSR/Paintings/component_selection.csv",
+      "source_sha256": "def800d5bae2ca17f2dd424f0ad951b102464f768a3b3a5e0ec8310f6ef376a2",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task4/Task4_PLSR/Paintings/training_cv_predictions.csv",
+      "bytes": 38122,
+      "sha256": "730e3236109f40153077eddacec7e8838872e81826a3181f70e85361b414a660",
+      "source": "output/BCAI_Task1-4_Final/task4/Task4_PLSR/Paintings/training_cv_predictions.csv",
+      "source_sha256": "730e3236109f40153077eddacec7e8838872e81826a3181f70e85361b414a660",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task4/Task4_PLSR/Paintings/validation_predictions.csv",
+      "bytes": 11329,
+      "sha256": "19c26143011249573a3a4489a55976ae3d7d16696f0eb06e282e36706854ade8",
+      "source": "output/BCAI_Task1-4_Final/task4/Task4_PLSR/Paintings/validation_predictions.csv",
+      "source_sha256": "19c26143011249573a3a4489a55976ae3d7d16696f0eb06e282e36706854ade8",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task4/Task4_PLSR/pooled_10fold/coefficients.csv",
+      "bytes": 334,
+      "sha256": "bc9082d96020e9cd81156ae1bfdac339b9ae565bf53ebb5b99889081b563651a",
+      "source": "output/BCAI_Task1-4_Final/task4/Task4_PLSR/pooled_10fold/coefficients.csv",
+      "source_sha256": "bc9082d96020e9cd81156ae1bfdac339b9ae565bf53ebb5b99889081b563651a",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task4/Task4_PLSR/pooled_10fold/comparison.csv",
+      "bytes": 1207,
+      "sha256": "5a9e59e56bd01ba8860e9f1f8e49c481e792e3ffa8bf8508b60ec514679928dd",
+      "source": "output/BCAI_Task1-4_Final/task4/Task4_PLSR/pooled_10fold/comparison.csv",
+      "source_sha256": "5a9e59e56bd01ba8860e9f1f8e49c481e792e3ffa8bf8508b60ec514679928dd",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task4/Task4_PLSR/pooled_10fold/component_selection.csv",
+      "bytes": 608,
+      "sha256": "080f8d1977cfcd05bdbd3ce16a1218d522ed01bf252dce63f858f9a5f27052a9",
+      "source": "output/BCAI_Task1-4_Final/task4/Task4_PLSR/pooled_10fold/component_selection.csv",
+      "source_sha256": "080f8d1977cfcd05bdbd3ce16a1218d522ed01bf252dce63f858f9a5f27052a9",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task4/Task4_PLSR/pooled_10fold/training_cv_predictions.csv",
+      "bytes": 88238,
+      "sha256": "2976a34f4e449ffea873013b4fe5b4059968c149bfd7bd51d789741f867b1d9b",
+      "source": "output/BCAI_Task1-4_Final/task4/Task4_PLSR/pooled_10fold/training_cv_predictions.csv",
+      "source_sha256": "2976a34f4e449ffea873013b4fe5b4059968c149bfd7bd51d789741f867b1d9b",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task4/Task4_PLSR/pooled_10fold/validation_predictions.csv",
+      "bytes": 23946,
+      "sha256": "b2532f1380f71a1d3eab9884554ac05c2c80a51519837e9c9e0b4acf2d666eed",
+      "source": "output/BCAI_Task1-4_Final/task4/Task4_PLSR/pooled_10fold/validation_predictions.csv",
+      "source_sha256": "b2532f1380f71a1d3eab9884554ac05c2c80a51519837e9c9e0b4acf2d666eed",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task4/Task4_PLSR/Quotes/coefficients.csv",
+      "bytes": 312,
+      "sha256": "839803f825a97a6c3bea931513fd13c139c0ed5185e724f8223e5c6786f2f6b9",
+      "source": "output/BCAI_Task1-4_Final/task4/Task4_PLSR/Quotes/coefficients.csv",
+      "source_sha256": "839803f825a97a6c3bea931513fd13c139c0ed5185e724f8223e5c6786f2f6b9",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task4/Task4_PLSR/Quotes/comparison.csv",
+      "bytes": 436,
+      "sha256": "2f464315c2e15e359914bb4fda51275f99cf8859562c33e339bd19267e6a16e2",
+      "source": "output/BCAI_Task1-4_Final/task4/Task4_PLSR/Quotes/comparison.csv",
+      "source_sha256": "2f464315c2e15e359914bb4fda51275f99cf8859562c33e339bd19267e6a16e2",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task4/Task4_PLSR/Quotes/component_selection.csv",
+      "bytes": 542,
+      "sha256": "505853cb82be4c85344e28112447b19cbd8202f98949788dc8a8bde24be0496b",
+      "source": "output/BCAI_Task1-4_Final/task4/Task4_PLSR/Quotes/component_selection.csv",
+      "source_sha256": "505853cb82be4c85344e28112447b19cbd8202f98949788dc8a8bde24be0496b",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task4/Task4_PLSR/Quotes/training_cv_predictions.csv",
+      "bytes": 50303,
+      "sha256": "0be14aed8f83aaa218370a820e9454a8a9d5bf185542198f9570615bfedb3c97",
+      "source": "output/BCAI_Task1-4_Final/task4/Task4_PLSR/Quotes/training_cv_predictions.csv",
+      "source_sha256": "0be14aed8f83aaa218370a820e9454a8a9d5bf185542198f9570615bfedb3c97",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task4/Task4_PLSR/Quotes/validation_predictions.csv",
+      "bytes": 12826,
+      "sha256": "50fda4f97a25a5569861553b2d2084d588dc0101be1315462141c7e775712864",
+      "source": "output/BCAI_Task1-4_Final/task4/Task4_PLSR/Quotes/validation_predictions.csv",
+      "source_sha256": "50fda4f97a25a5569861553b2d2084d588dc0101be1315462141c7e775712864",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task4/Task4_PLSR/Task4_10fold_summary.csv",
+      "bytes": 1250,
+      "sha256": "0919f90ab06764333a6babb5f11dd515e35b3215236350df25bff1800194ac69",
+      "source": "output/BCAI_Task1-4_Final/task4/Task4_PLSR/Task4_10fold_summary.csv",
+      "source_sha256": "0919f90ab06764333a6babb5f11dd515e35b3215236350df25bff1800194ac69",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "model_prediction/task4/verified_metrics.csv",
+      "bytes": 803,
+      "sha256": "6fc23b37fe10d279a7d50e54c8e5b5488e4699c96d6700addf59dfd0180e2f54",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "model_prediction/verify_results.py",
+      "bytes": 6897,
+      "sha256": "021e34a1fac29463bc69c1e984d5d694e2b022fc0731c326b03250bf47bf3286",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "README.md",
+      "bytes": 5368,
+      "sha256": "7a7bfb270ef0e5d382571768b80ab2ca78c30e19a2aed36d08e53d4fe27d192f",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "requirements.txt",
+      "bytes": 64,
+      "sha256": "8ff04e92fc9617676ae03a71b218480d5aab37b924a606cb942c744ea13e70d0",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    },
+    {
+      "file": "verification.json",
+      "bytes": 3647,
+      "sha256": "3e954c8efa7af7b5ed76d59d01c9b1034d0e243badd9d375b45b8304b94a6a89",
+      "origin": "Repository assembly: reproducible preprocessing, derived metrics, within-person analysis code, or documentation"
+    }
+  ]
+}

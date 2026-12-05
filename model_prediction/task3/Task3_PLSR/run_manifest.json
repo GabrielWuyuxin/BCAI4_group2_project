@@ -1,0 +1,76 @@
+{
+  "target": "performance",
+  "pupil_features": [
+    "historical_performance",
+    "historical_pupilsize",
+    "risk",
+    "current_pupilsize",
+    "post_rest"
+  ],
+  "pooled_context": [
+    "quotes"
+  ],
+  "seed": 20261126,
+  "cv_folds": 10,
+  "component_selection": "Minimum pooled out-of-fold RMSE, components 1..number of predictors; same non-nested selection as Task 2.",
+  "audit_status": "passed",
+  "raw_rows_verified": 1022,
+  "checks": [
+    "Identical PLS solver and component-selection code",
+    "Identical sample/history logic after physiological substitution",
+    "Same participant split and fold IDs as Task 2",
+    "Shared-row covariates and targets match Task 2",
+    "All retained rows checked against raw behaviour and pupil records",
+    "Saved coefficients reproduce validation predictions",
+    "Saved predictions reproduce all summary metrics"
+  ],
+  "versions": {
+    "numpy": "2.3.1",
+    "pandas": "2.3.1"
+  },
+  "sources": [
+    {
+      "path": "BCAI-group-main\\data\\PaintingsBehaviour.csv",
+      "sha256": "169f18c63894fd68e088f2875366d3fece56fc6b3cfefdb384c8ce155c3ae4fb"
+    },
+    {
+      "path": "BCAI-group-main\\data\\PaintingsPupil.csv",
+      "sha256": "eaef9a17e0b8a575335d0b7acbdb7cec13cd5d51a5e793363046a2ef3c1a7a90"
+    },
+    {
+      "path": "BCAI-group-main\\data\\QuotesBehaviour.csv",
+      "sha256": "fe3880d036e1afc557469e905ba88c55e7c2e8feadb9a3acaaa7c9e9b4c84c20"
+    },
+    {
+      "path": "BCAI-group-main\\data\\QuotesPupil.csv",
+      "sha256": "6ef0fdc2c7bc8c2a76c3b66ad2f5c52e22d080359d08c504ba907a25c4255923"
+    },
+    {
+      "path": "work\\table-audit\\participant_train_validation_split.json",
+      "sha256": "1db1df41017dd48910f8c874d4ea16107b2a20440f5fa49b4a61c3f1424863de"
+    },
+    {
+      "path": "output\\task2_cv.py",
+      "sha256": "c58f545ee06baaba59de47624c0dfc3c85e818b37ee50633f9bde63fe494800a"
+    },
+    {
+      "path": "output\\Task2_PLSR\\fit_plsr.py",
+      "sha256": "199745ca6c1a984e2dd3faf97bd51b3de64b209d1956ba3a60973e5fb3f7f0e5"
+    },
+    {
+      "path": "output\\Paintings_heart_comparison\\fit_models.py",
+      "sha256": "757878db2992632e5b8f573d8c18688446a50993f16e195694a345687df279ce"
+    },
+    {
+      "path": "output\\task3_cv.py",
+      "sha256": "357a993420fd3ba3349d8b0705dad32c1043fdfb09d7a73ef97035bc8a8c074e"
+    },
+    {
+      "path": "output\\Task3_PLSR\\fit_plsr.py",
+      "sha256": "cbb594e6b0ae49a8e230a3426141335b44517f4d0988c86aec5585ad43c7ff49"
+    }
+  ],
+  "baseline": "Independent Task 1 QR; no embedded baseline in Task 3.",
+  "comparison_script": "output/compare_tasks.py",
+  "separation_verification": "output/Task1_Quadratic/verification.json"
+}

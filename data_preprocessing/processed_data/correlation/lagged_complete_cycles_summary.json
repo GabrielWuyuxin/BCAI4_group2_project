@@ -1,0 +1,54 @@
+{
+  "Paintings": {
+    "participants": 36,
+    "cycles": 409,
+    "min_cycles": 4,
+    "median_cycles": 11.5,
+    "max_cycles": 19,
+    "counts_distribution": {
+      "4": 2,
+      "5": 2,
+      "6": 2,
+      "7": 4,
+      "8": 1,
+      "9": 2,
+      "10": 2,
+      "11": 3,
+      "12": 2,
+      "13": 2,
+      "14": 3,
+      "15": 3,
+      "16": 5,
+      "17": 1,
+      "19": 2
+    },
+    "pupil_AEP_disagreements": 13,
+    "pupil_RPE_disagreements": 0,
+    "heart_risk_disagreements": 0,
+    "heart_novelty_disagreements": 0
+  },
+  "Quotes": {
+    "participants": 52,
+    "cycles": 511,
+    "min_cycles": 4,
+    "median_cycles": 10.0,
+    "max_cycles": 15,
+    "counts_distribution": {
+      "4": 1,
+      "5": 2,
+      "6": 3,
+      "7": 3,
+      "8": 2,
+      "9": 11,
+      "10": 9,
+      "11": 7,
+      "12": 8,
+      "13": 5,
+      "15": 1
+    },
+    "pupil_AEP_disagreements": 19,
+    "pupil_RPE_disagreements": 0,
+    "heart_risk_disagreements": 5,
+    "heart_novelty_disagreements": 4
+  }
+}

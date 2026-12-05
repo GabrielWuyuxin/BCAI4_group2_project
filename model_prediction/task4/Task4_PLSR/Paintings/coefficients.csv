@@ -1,0 +1,2 @@
+﻿model,components,intercept,historical_performance,historical_heartrate,risk,current_heartrate,post_rest,historical_pupilsize,current_pupilsize
+with_heart_pupil,3,1.67703572097317,1.11455882814051,-0.33738097467312,1.27301606961014,-0.0171739813832198,-0.629034550207309,1.29174652618958,0.106498062049176

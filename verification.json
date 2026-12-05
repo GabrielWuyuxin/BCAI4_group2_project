@@ -1,0 +1,108 @@
+{
+  "status": "passed",
+  "model_train_validation_tables": 46,
+  "saved_models_verified": 23,
+  "per_fold_metric_rows": 230,
+  "checks": [
+    "Inputs/targets/folds equal preserved prediction tables",
+    "No participant overlaps between training and validation",
+    "Ten participant-grouped folds per training set",
+    "Saved linear coefficients and MLP weights reproduce validation predictions",
+    "CV/validation RMSE, MAE and R2 reproduce comparison and task summary tables",
+    "Pooled condition-specific comparison metrics reproduce saved predictions"
+  ],
+  "note": "Fold metrics are recomputed from saved out-of-fold predictions, without model refitting.",
+  "portability": {
+    "status": "passed",
+    "raw_excel_to_source_csv_equivalence": true,
+    "raw_correlation_equivalence": true,
+    "participant_split_equivalence": true,
+    "all_model_inputs_rebuilt_and_verified": true,
+    "model_entry_points_imported": 7,
+    "original_raw_data_unchanged": true,
+    "note": "Checked in an isolated repository copy; fitted models were not retrained."
+  },
+  "source_csv_markdown_structure_checks": 177,
+  "copied_noncode_files_preserved_byte_for_byte": 197,
+  "six_original_individual_pdfs_preserved": true,
+  "correlation_statistics": [
+    {
+      "panel": "01_reward_heart",
+      "task": "Paintings",
+      "x": "history_mean_actual_reward",
+      "y": "heart_exploration",
+      "analysis": "within-person centered",
+      "n": 409,
+      "participants": 36,
+      "slope": -0.193693095228016,
+      "r": -0.314394468203998,
+      "cluster_robust_se": 0.0509518412579746,
+      "cluster_robust_p": 0.0005521207486134
+    },
+    {
+      "panel": "02_heart_performance",
+      "task": "Paintings",
+      "x": "heart_exploration",
+      "y": "performance",
+      "analysis": "within-person centered",
+      "n": 409,
+      "participants": 36,
+      "slope": -0.829234958470012,
+      "r": -0.16242215851498,
+      "cluster_robust_se": 0.192589521129392,
+      "cluster_robust_p": 0.000127810817208
+    },
+    {
+      "panel": "03_heart_pupil",
+      "task": "Paintings",
+      "x": "heart_exploration",
+      "y": "pupil_exploration",
+      "analysis": "within-person centered",
+      "n": 409,
+      "participants": 36,
+      "slope": 0.140152977386023,
+      "r": 0.218874575845736,
+      "cluster_robust_se": 0.0325967615871778,
+      "cluster_robust_p": 0.0001301341760106
+    },
+    {
+      "panel": "04_reward_pupil",
+      "task": "Paintings",
+      "x": "history_mean_actual_reward",
+      "y": "pupil_exploration",
+      "analysis": "within-person centered",
+      "n": 409,
+      "participants": 36,
+      "slope": -0.0185857051476621,
+      "r": -0.0471121353429732,
+      "cluster_robust_se": 0.0275481208488711,
+      "cluster_robust_p": 0.504322166907469
+    },
+    {
+      "panel": "05_pupil_performance",
+      "task": "Paintings",
+      "x": "pupil_exploration",
+      "y": "performance",
+      "analysis": "within-person centered",
+      "n": 409,
+      "participants": 36,
+      "slope": -0.409432357227229,
+      "r": -0.0513519391119488,
+      "cluster_robust_se": 0.385614142585699,
+      "cluster_robust_p": 0.295613245965779
+    },
+    {
+      "panel": "06_heart_SB",
+      "task": "Paintings",
+      "x": "heart_exploration",
+      "y": "SB",
+      "analysis": "within-person centered",
+      "n": 409,
+      "participants": 36,
+      "slope": -0.0800210520300622,
+      "r": -0.202372280370907,
+      "cluster_robust_se": 0.0147975699141425,
+      "cluster_robust_p": 4.66431576992541e-06
+    }
+  ]
+}

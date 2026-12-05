@@ -1,0 +1,7 @@
+﻿task,split,people,task3_cycles,task2_cycles,common_cycles,task3_only_cycles,task2_only_cycles
+Paintings,train,28,389,317,315,74,2
+Paintings,validation,8,105,94,94,11,0
+Quotes,train,41,414,406,406,8,0
+Quotes,validation,11,114,105,105,9,0
+pooled,train,69,803,723,721,82,2
+pooled,validation,19,219,199,199,20,0

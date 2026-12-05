@@ -1,0 +1,3 @@
+model,stage,task,people,cycles,RMSE,MAE,R2
+mlp_with_heart,grouped_10fold,Paintings,28,317,16.19317226117555,13.034250227997942,0.1641081036693346
+mlp_with_heart,validation,Paintings,8,94,16.019765349993328,13.306553120300054,0.18757995491037271

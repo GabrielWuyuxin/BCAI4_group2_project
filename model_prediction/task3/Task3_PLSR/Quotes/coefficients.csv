@@ -1,0 +1,2 @@
+﻿model,components,intercept,historical_performance,historical_pupilsize,risk,current_pupilsize,post_rest
+with_pupil,1,10.1801496198882,0.629035627617158,-0.00888679400810888,0.32022816842921,-0.111118390843057,6.35944664804524

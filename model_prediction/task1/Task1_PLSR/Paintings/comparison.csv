@@ -1,0 +1,3 @@
+﻿model,evaluation,task,people,cycles,RMSE,MAE,R2,components
+PLSR,grouped_10fold,Paintings,28,391,15.726046108181,12.7309940608122,0.196668016996522,3
+PLSR,validation,Paintings,8,105,16.0381970144728,13.6593207143577,0.177736813477641,3

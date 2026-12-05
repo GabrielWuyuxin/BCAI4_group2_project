@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "verified_physiology_prediction_files": 24,
+  "checks": [
+    "Behaviour-only Task 1 inputs",
+    "History and target checked against raw rows",
+    "Same participant folds and covariates on overlapping rows",
+    "Task 1 saved coefficients reproduce predictions",
+    "Task 1 summary metrics reproduced",
+    "All active physiological predictions unchanged within 1e-12",
+    "No embedded baseline predictions in active Task 2/3 outputs"
+  ],
+  "sources": [
+    {
+      "path": "output\\task1_cv.py",
+      "sha256": "eb66b3ab3f9fb43ca94737ae0c3c5d6288a38eaaf435fc8cc74f3ad678e145f7"
+    },
+    {
+      "path": "output\\Task1_Quadratic\\fit_quadratic.py",
+      "sha256": "c8b4902c02ceff3a5158d6780c9b1d9ebba6c8ddb9906d80adc4851f0de13ee6"
+    },
+    {
+      "path": "output\\compare_tasks.py",
+      "sha256": "7f944e09404666e296cf4826d4a5e8ec772b394b65c43eba2a82c2683b3031a4"
+    }
+  ]
+}
